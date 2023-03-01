@@ -1,18 +1,53 @@
 # Description générale du projet
 
-1. Contexte
+## Présentation du client
+Le client se nomme monsieur Arnaud Guerry et représentera lors de ce projet la société de mastering Electric city.
 
-2. Présentation du client et de son domaine d'activité
+## Présentation du projet
+Monsieur Guerry souhaite faire la refonte du site d'Electric city. Actuellement, leur site présente le studio d'Electric city. Il permet de développer leur visibilité sur internet, ainsi que de les contacter plus facilement. 
 
-3. Description du besoin
+Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du site. Ensuite, Il s'agira de développer une interface entre Electric city et ses clients pour pouvoir interagir entre eux directement depuis le site.
 
-4. Objectif / valeur ajoutée du projet pour le client
+## Objectifs du client
+- Augmenter la visibilité sur internet pour attirer de nouveau client.
+- Facilité l'interaction entre Electric city et leur clients. 
+- Sécuriser le travail effectué lors d'un service sur le site (à définir plus en profondeur)
+- Améliorer l'UX et GUI
 
-5. Contraintes
+## Intervenants
+Les clients sont Arnaud Guerry et Alan (Owner d'Electric city), Alessandro Perta participera comme consultant SEO (Search Engine Optimization).
+
+Les prestataires sont :
+- Martin Hayot
+- Gaetan Leplae
+- Emilien Perremans
+- Basil Huwart
+
+Etudiants à l'Ephec en Bac 2 de la section technologies de l'informatique.
+
+## Demandes fonctionnelles
+
+## Contraintes
+- Le site doit être disponible en Français, Anglais, Néerlandais.
+- Il faut que le référencement du nouveau site soit le même que l'ancien.
+- Le site doit être modulable et modifiable par Electric city si besoin.
+
+
+## UX/GUI
+
+## Planification
+Un rendez-vous s’effectuera avec le client toutes les deux semaines afin de 
+mettre au point l’avancement et récupérer d’éventuels commentaires.
+
+## MVP
+Un MVP (aussi appelé « Minimum Viable Product ») sera fourni au client. 
+Ce prototype contiendra des fonctionnalités très basiques mais déjà 
+fonctionnelles.
 
 # Contacts avec le client
 
 1. Organisation des interactions
+Organisation d'une réunion google meet toute les deux semaines.
 
 2. Compte-rendu des contacts avec le client
 
@@ -21,7 +56,7 @@
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+| 21/02/23             |   Présentation du projet par le client et FAQ       | -------------|
 |              |                       |                    |
 |              |                       |                    |
 
