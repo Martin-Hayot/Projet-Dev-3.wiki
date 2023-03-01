@@ -27,16 +27,16 @@ En tant que **visiteur**, j'aimerai pouvoir créer un compte.
     - Perremans Emilien
 
 ## 3. Historique des Demandes
-### Objectif
+- ### Objectif
 En tant que **client**, j'aimerais pouvoir voir l'historique de mes demandes. 
-### Description
-### Auteur
+- ### Description
+- ### Auteur
     - Gaëtan Leplae
 
 ## 4. Demandes client
-### Objectif
+- ### Objectif
 En tant qu'**administrateur**, j'aimerais pouvoir accéder aux demandes de mes clients.
-### Description
-### Auteur
+- ### Description
+- ### Auteur
     - Martin Hayot
 
