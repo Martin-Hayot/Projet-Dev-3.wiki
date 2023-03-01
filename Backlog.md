@@ -91,9 +91,9 @@
 
 ## 10. Demandes client
 - ### Objectif
-
+  - En tant que visiteur/utilisateur, j'aimerais accéder aux prix que propose Electric city afin de voir si cela rentre dans mon budget. 
 - ### Description
-
+  - Les prix seront affichés et détaillés dans un pages dédié a cet effet.
 - ### Auteur
-    -
+    -Gaetan Lepale
 
