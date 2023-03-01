@@ -14,29 +14,86 @@
 
 ## 1. Développer L'UX
 - ### Objectif
-En tant que **client**, j'aimerai ne pas chercher trop longtemps pour accéder aux fonctionnalités que je recherche.
+  - En tant que **client**, j'aimerai ne pas chercher trop longtemps pour accéder aux fonctionnalités que je recherche.
 - ### Description
+   - L'interface doit être ergonomique pour que l'utilisateur/client puisse facilement trouver les fonctionnalités qui l'intéresse.
 - ### Auteur
     - Basil Huwart
 
 ## 2. Login utilisateur
 - ### Objectif
-En tant que **visiteur**, j'aimerai pouvoir créer un compte.
+  - En tant que **visiteur**, j'aimerai pouvoir créer un compte.
 - ### Description
+  - Créé un compte pour pouvoir accéder a son espace utilisateur personnel. Il est obligatoire de se créer un compte utilisateur pour passer des commandes car cela implique des données personnelles
 - ### Auteur
     - Perremans Emilien
 
 ## 3. Historique des Demandes
 - ### Objectif
-En tant que **client**, j'aimerais pouvoir voir l'historique de mes demandes. 
+  - En tant que **client**, j'aimerais pouvoir voir l'historique de mes demandes. 
 - ### Description
+  - Lors de la commande d'un service le client peux accéder à l'historique de toutes ses commandes.
 - ### Auteur
     - Gaëtan Leplae
 
 ## 4. Demandes client
 - ### Objectif
-En tant qu'**administrateur**, j'aimerais pouvoir accéder aux demandes de mes clients.
+  - En tant qu'**administrateur**, j'aimerais pouvoir accéder aux demandes de mes clients.
 - ### Description
+  - L'administrateur peut accéder à un espace dédié à la gestion des commandes qui sont triées.
 - ### Auteur
     - Martin Hayot
+
+## 5. Demandes client
+- ### Objectif
+  - En tant que visiteur/utilisateur, j'aimerais pouvoir contacter Electric city via le site
+- ### Description
+  - Une page de contact comprenant un formulaire sera disponible sur le site pour contacter Electric city.
+- ### Auteur
+    - Martin Hayot
+
+## 6. Demandes client
+- ### Objectif
+  - En tant que visiteur/utilisateur, j'aimerais pouvoir accéder au site dans ces trois langues (Français, Anglais, Néerlandais) afin d'avoir un plus grand confort.
+- ### Description
+  - La page d'accueil permet de choisir entre trois langues (Français, Anglais, Néerlandais)
+- ### Auteur
+    - Gaetan Leplae
+
+
+## 7. Demandes client
+- ### Objectif
+  - En tant que propriétaire du site, j'aimerais que le site puisse être accessible en trois langues différentes (Français, Anglais, Néerlandais) afin de 
+    toucher un publique plus large.
+- ### Description
+  - La page d'accueil permet de choisir entre trois langues (Français, Anglais, Néerlandais)
+- ### Auteur
+    - Basil Huwart
+
+
+## 8. Demandes client
+- ### Objectif
+  - En tant que visiteur/utilisateur, j'aimerais pouvoir voir les équipements utilisés par Electric city dans le but de m'informer de leur spécificités et 
+    leur manière de travailler.
+- ### Description
+  - Une page sera dédiée pour la présentation d'Electric city. Plusieurs photos seront parsemées sur le sites pour montrer le studio et les équipements.
+- ### Auteur
+    - Emilien Perremans
+
+## 9. Demandes client
+- ### Objectif
+  - En tant que propriétaire du site, j'aimerais que le site soit facilement modulable afin de modifié et/ou rajouter des photos pour présenter 
+    l'équipement.
+- ### Description
+  - Dans un espace dédié, des photos peuvent être rajoutées et/ou modifiées a tout moment par le propriétaire et/ou administrateur du site.
+- ### Auteur
+    - Martin Hayot
+
+## 10. Demandes client
+- ### Objectif
+
+- ### Description
+
+- ### Auteur
+    -
 
