@@ -12,7 +12,7 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-## 1. Développer L'UX
+## 11. Développer L'UX
 - ### Objectif
   - En tant que **client**, j'aimerai ne pas chercher trop longtemps pour accéder aux fonctionnalités que je recherche.
 - ### Description
