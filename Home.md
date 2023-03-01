@@ -4,21 +4,26 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Martin Hayot | Martin-Hayot | [Lien US] | [Lien US] 
+Gaetan Leplae | Gaetan2002 | [Lien US] | [Lien US] 
+Emilien Perremans | EmilienPerremans | [Lien US] | [Lien US] 
+Basil Huwart | bahuwart | [Lien US] | [Lien US] 
 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Monsieur Guerry souhaite faire la refonte du site d'Electric city. Actuellement, leur site présente le studio d'Electric city. Il permet de développer leur visibilité sur internet, ainsi que de les contacter plus facilement.
+
+Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du site. Ensuite, Il s'agira de développer une interface entre Electric city et ses clients pour pouvoir interagir entre eux directement depuis le site.
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Nodejs / Express js
+* Frontend : Vue js
+* Gestion du temps : Clockify
+* Planning : Trello
+* DB : Maria DB
+* Design : Mui / Figma
 
 ## Site du projet
 
@@ -35,7 +40,8 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+Nous avons crée un serveur discord où nous mettons en commun chaque ressources et information que nous trouvons. Nous utilisons aussi plusieurs canaux de discussions. Les réunions sont décidés à l'avance, Cependant, le jour peut-être différent chaque semaine car nous faisons en fonction des disponibilités.
+Les réunions avec le client sont décidés toute les deux semaines selon les disponibilités. Celles-ci servent à montrer l'avancement du projet pour récupérer des commentaires constructifs du client.
 
 
 # Outils utilisés
