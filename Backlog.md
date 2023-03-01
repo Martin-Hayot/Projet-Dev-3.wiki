@@ -20,10 +20,10 @@ En tant que **client**, j'aimerai ne pas chercher trop longtemps pour accéder a
     - Basil Huwart
 
 ## 2. Login utilisateur
-### Objectif
+- ### Objectif
 En tant que **visiteur**, j'aimerai pouvoir créer un compte.
-### Description
-### Auteur
+- ### Description
+- ### Auteur
     - Perremans Emilien
 
 ## 3. Historique des Demandes
