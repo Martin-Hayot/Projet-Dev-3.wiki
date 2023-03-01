@@ -12,7 +12,31 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+## 1. Développer L'UX
+- ### Objectif
+En tant que **client**, j'aimerai ne pas chercher trop longtemps pour accéder aux fonctionnalités que je recherche.
+- ### Description
+- ### Auteur
+    - Basil Huwart
+
+## 2. Login utilisateur
+### Objectif
+En tant que **visiteur**, j'aimerai pouvoir créer un compte.
+### Description
+### Auteur
+    - Perremans Emilien
+
+## 3. Historique des Demandes
+### Objectif
+En tant que **client**, j'aimerais pouvoir voir l'historique de mes demandes. 
+### Description
+### Auteur
+    - Gaëtan Leplae
+
+## 4. Demandes client
+### Objectif
+En tant qu'**administrateur**, j'aimerais pouvoir accéder aux demandes de mes clients.
+### Description
+### Auteur
+    - Martin Hayot
+
