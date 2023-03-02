@@ -15,7 +15,7 @@ Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du s
 - Améliorer l'UX et GUI
 
 ## Intervenants
-Les clients sont Arnaud Guerry et Alan (Owner d'Electric city), Alessandro Perta participera comme consultant SEO (Search Engine Optimization).
+Les clients sont Arnaud Guerry et Alan Ward (Owner d'Electric city), Alessandro Perta participera comme consultant SEO (Search Engine Optimization).
 
 Les prestataires sont :
 - Martin Hayot
