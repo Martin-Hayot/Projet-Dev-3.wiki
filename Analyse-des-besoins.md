@@ -1,7 +1,7 @@
 # Description générale du projet
 
 ## Présentation du client
-Le client se nomme monsieur Arnaud Guerry. Il est ingénieur son, il mixe et fait du mastering de piste audio. Il représentera lors de ce projet la société de mastering Electric city.
+Le client se nomme Arnaud Guerry. Il est ingénieur son, il mixe et fait du mastering de piste audio. Il représentera lors de ce projet la société de mastering Electric city.
 
 ## Présentation du projet
 Monsieur Guerry souhaite faire la refonte du site d'Electric city. Actuellement, leur site présente le studio d'Electric city. Il permet de développer leur visibilité sur internet, ainsi que de les contacter plus facilement. 
