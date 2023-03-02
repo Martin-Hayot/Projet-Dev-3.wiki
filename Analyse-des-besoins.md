@@ -47,8 +47,10 @@ fonctionnelles.
 # Contacts avec le client
 
 1. Organisation des interactions
-Organisation d'une réunion google meet toute les deux semaines. Si nous avons des questions, le client nous à donner son mail : arnaud.guerry@gmail.com
-et si besoin urgent nous pouvons le contacter par téléphone sur le +32 474 76 30 31
+
+Organisation d'une réunion google meet toute les deux semaines. Si nous avons des questions, le client nous à donner son mail et si besoin urgent nous pouvons le contacter par téléphone.
+- mail : arnaud.guerry@gmail.com
+- tél : +32 474 76 30 31
 
 2. Compte-rendu des contacts avec le client
 
