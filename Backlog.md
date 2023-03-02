@@ -44,7 +44,7 @@
 - ### Auteur
     - Martin Hayot
 
-## 5. Demandes client
+## 5. Contacter Electric city
 - ### Objectif
   - En tant que visiteur/utilisateur, j'aimerais pouvoir contacter Electric city via le site
 - ### Description
@@ -52,7 +52,7 @@
 - ### Auteur
     - Martin Hayot
 
-## 6. Demandes client
+## 6. Choix de la langue du site
 - ### Objectif
   - En tant que visiteur/utilisateur, j'aimerais pouvoir accéder au site dans ces trois langues (Français, Anglais, Néerlandais) afin d'avoir un plus grand confort.
 - ### Description
@@ -61,7 +61,7 @@
     - Gaetan Leplae
 
 
-## 7. Demandes client
+## 7. 6.bis
 - ### Objectif
   - En tant que propriétaire du site, j'aimerais que le site puisse être accessible en trois langues différentes (Français, Anglais, Néerlandais) afin de 
     toucher un publique plus large.
@@ -71,7 +71,7 @@
     - Basil Huwart
 
 
-## 8. Demandes client
+## 8. Information et photo de l'équipement
 - ### Objectif
   - En tant que visiteur/utilisateur, j'aimerais pouvoir voir les équipements utilisés par Electric city dans le but de m'informer de leur spécificités et 
     leur manière de travailler.
@@ -80,7 +80,7 @@
 - ### Auteur
     - Emilien Perremans
 
-## 9. Demandes client
+## 9. Site modulable
 - ### Objectif
   - En tant que propriétaire du site, j'aimerais que le site soit facilement modulable afin de modifié et/ou rajouter des photos pour présenter 
     l'équipement.
@@ -89,7 +89,7 @@
 - ### Auteur
     - Martin Hayot
 
-## 10. Demandes client
+## 10. Information des prix
 - ### Objectif
   - En tant que visiteur/utilisateur, j'aimerais accéder aux prix que propose Electric city afin de voir si cela rentre dans mon budget. 
 - ### Description
