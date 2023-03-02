@@ -95,13 +95,45 @@
 - ### Description
   - Les prix seront affichés et détaillés dans un pages dédié a cet effet.
 - ### Auteur
-    -Gaetan Lepale
+    - Gaetan Lepale
 
-## 11. Notification de commande par mail
+## 11. Notification de nouvelle commande par mail
 - ### Objectif
   - En tant qu'administrateur, j'aimerais recevoir un mail lorsqu'un utilisateur passe une commande dans le but de m'avertir des demandes des clients.
 - ### Description
   - Un mail est envoyer a chaque nouvelle commande sur le mail choisis par l'administrateur.
 - ### Auteur
+    - Martin Hayot
+
+## 12. Dépôt du mix terminé
+- ### Objectif
+  - En tant que administrateur, j'aimerais pouvoir déposer le mix terminé afin que le client puisse avoir une preview.
+- ### Description
+  - Une page dédiée permettra de déposer un fichier son qui sera directement envoyé dans l'espace client correspondant. 
+- ### Auteur
+    - Martin Hayot 
+
+## 13. Découpage automatique des mix déposés
+- ### Objectif
+  - En tant qu'administrateur, j'aimerais que le mix déposé soit automatiquement coupé au début et a la fin pour que le client puisse accéder à une 
+    preview.
+- ### Description
+  - Lors du dépôt d'un mix,, il sera automatiquement découpé pour que le client écoute juste une partie.
+- ### Auteur
+    - Gaetan Leplae
+
+## 14. Notification de commande fini par mail
+- ### Objectif
+  - En tant que client, j'aimerais recevoir un mail lorsque ma commande est fini afin d'être mis au courant.
+- ### Description
+  - Un mail automatique sera envoyé sur le mail du client correspondant dès que la commande est terminée.
+- ### Auteur
+    -Martin Hayot
+
+## 15. 
+- ### Objectif
+  - En tant que client, j'aimerais pouvoir accéder à mes commande terminé afin de voir une preview pour donner un feedback.
+- ### Description
+  - - ### Auteur
     -Martin Hayot
 
