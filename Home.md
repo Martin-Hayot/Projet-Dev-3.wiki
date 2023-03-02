@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 09 - Projet du site web d'Electric city
 
 ## Membres du groupe
 
