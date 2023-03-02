@@ -97,3 +97,11 @@
 - ### Auteur
     -Gaetan Lepale
 
+## 11. Notification de commande par mail
+- ### Objectif
+  - En tant qu'administrateur, j'aimerais recevoir un mail lorsqu'un utilisateur passe une commande dans le but de m'avertir des demandes des clients.
+- ### Description
+  - Un mail est envoyer a chaque nouvelle commande sur le mail choisis par l'administrateur.
+- ### Auteur
+    -Martin Hayot
+
