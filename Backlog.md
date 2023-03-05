@@ -73,7 +73,7 @@
     - Basil Huwart
 
 
-## 8. Information et photo de l'équipement
+## 8. Présentation de l'équipement
 - ### Objectif
   - En tant que visiteur/utilisateur, j'aimerais pouvoir voir les équipements utilisés par Electric city dans le but de m'informer de leur spécificités et 
     leur manière de travailler.
