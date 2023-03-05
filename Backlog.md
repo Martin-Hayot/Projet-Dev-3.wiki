@@ -6,6 +6,8 @@
 
 * Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
+* Visiteur : Personne qui arrive sur le site et qui n'est pas enregistré, n'a pas accès à l'espace client tant qu'il/elle n'est pas inscrit(e). 
+
 # User Stories
 
 [A TRIER PAR PRIORITE]
