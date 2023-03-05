@@ -128,12 +128,12 @@
 - ### Description
   - Un mail automatique sera envoyé sur le mail du client correspondant dès que la commande est terminée.
 - ### Auteur
-    -Martin Hayot
+    - Martin Hayot
 
 ## 15. 
 - ### Objectif
   - En tant que client, j'aimerais pouvoir accéder à mes commande terminé afin de voir une preview pour donner un feedback.
 - ### Description
-  - - ### Auteur
-    -Martin Hayot
+- ### Auteur
+    - Martin Hayot
 
