@@ -30,7 +30,7 @@
 - ### Auteur
     - Perremans Emilien
 
-## 3. Historique des Demandes
+## 3. Historique des demandes
 - ### Objectif
   - En tant que **client**, j'aimerais pouvoir voir l'historique de mes demandes. 
 - ### Description
@@ -63,7 +63,7 @@
     - Gaetan Leplae
 
 
-## 7. 6.bis
+## 6. bis
 - ### Objectif
   - En tant que propriétaire du site, j'aimerais que le site puisse être accessible en trois langues différentes (Français, Anglais, Néerlandais) afin de 
     toucher un publique plus large.
