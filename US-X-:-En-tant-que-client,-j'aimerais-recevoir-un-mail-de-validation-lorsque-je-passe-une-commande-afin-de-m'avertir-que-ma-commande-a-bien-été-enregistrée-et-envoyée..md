@@ -1,25 +1,21 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Lorsque qu'un client passe une commande sur le site, un mail de confirmation avec les informations encodées doit être envoyé au client pour confirmer que la commande a bien été transmise à l'entreprise.
 
+L'intérêt ici est que le mail s'envoie après que la commande du client soit encodée dans la liste des commandes de l'entreprise. Cela permet d'avoir un retour chez le client qui se verra notifié que la démarche de son côté est correctement faite.
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Le serveur backend encode correctement les données dans le mail
+* Le serveur envoie correctement le mail à la bonne adresse
+* Le client reçoit correctement le mail dans sa boîte
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsque le client valide sa commande sur le site : 
+   - Si tout va bien, il reçoit son mail dans les 5 minutes suivant l'enregistrement de la commande
+   - Si il y a un problème avec le serveur, un mail est directement envoyé au client disant de réessayer ultérieurement
+   - Si au bout de 5 minutes aucun mail n'est reçu, un mail est envoyé pour dire qu'il y a eu un problème et qu'il est préférable d'appeler si la commande est bien reçue par l'entreprise
 
 ## Validations génériques
 
@@ -39,35 +35,41 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Cette fonctionnalité est utilisé après qu'un client ait validé sa commande sur le site. C'est-à-dire après qu'il ait appuyer sur un bouton de validation et ce sans erreur.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+<img width="401" alt="Capture d’écran 2023-03-08 à 15 23 03" src="https://user-images.githubusercontent.com/94972132/223737945-3018215b-1977-4ca0-af9b-8eca9154793a.png">
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* L'espace client doit être en place
+* Le formulaire de commande
+* L'envoie du formulaire de commande au serveur
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+A définir
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+A définir
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+A priori pas besoin de lecture de DB vu que l'envoie du mail se fait au moment de l'enregistrement de la commande.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Récupération des données d'une commande
+- Mise en forme des données pour qu'elles soient prêtes à être mise en mail
+- Mise en forme du mail
+- Envoi du mail
 
-+ Estimation du temps de réalisation
+2h à 2h30 d'apprentissage
+
+Prévoir environ 8h d'implémentation maximum
 
