@@ -1,10 +1,8 @@
 # Liste des utilisateurs
 
-* Administrateur : Il récupère les commandes et les traite
+* Administrateur : Personne qui récupère les commandes et les traite.
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
-* Client : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client : Personne qui détiens un compte.
 
 * Visiteur : Personne qui arrive sur le site et qui n'est pas enregistré. Il a accès au site vitrine, peut contacter Electric city et peut se créer un compte.
 
