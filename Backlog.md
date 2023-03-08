@@ -14,13 +14,7 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-## 1. Développer L'UX
-- ### Objectif
-  - En tant que **client**, j'aimerai ne pas chercher trop longtemps pour accéder aux fonctionnalités que je recherche.
-- ### Description
-   - L'interface doit être ergonomique pour que l'utilisateur/client puisse facilement trouver les fonctionnalités qui l'intéresse.
-- ### Auteur
-    - Basil Huwart
+
 
 ## 2. Login utilisateur
 - ### Objectif
@@ -60,24 +54,14 @@
 - ### Description
   - La page d'accueil permet de choisir entre trois langues (Français, Anglais, Néerlandais)
 - ### Auteur
-    - Gaetan Leplae
-
-
-## 6. Bis
-- ### Objectif
-  - En tant que propriétaire du site, j'aimerais que le site puisse être accessible en trois langues différentes (Français, Anglais, Néerlandais) afin de 
-    toucher un publique plus large.
-- ### Description
-  - La page d'accueil permet de choisir entre trois langues (Français, Anglais, Néerlandais)
-- ### Auteur
+    - Gaetan Leplae 
     - Basil Huwart
-
 
 ## 8. Présentation de l'équipement
 - ### Objectif
   - En tant que visiteur/utilisateur, j'aimerais pouvoir voir les équipements utilisés par Electric city dans le but de m'informer de leur spécificités et 
     leur manière de travailler.
-- ### Description
+- ### Description 
   - Une page sera dédiée pour la présentation d'Electric city. Plusieurs photos seront parsemées sur le sites pour montrer le studio et les équipements.
 - ### Auteur
     - Emilien Perremans
@@ -141,7 +125,7 @@
 - ### Auteur
     - Martin Hayot
 
-## Mail de validation de commande
+## 16 .Mail de validation de commande
 - ### Objectif
 	- En tant que client, j'aimerais recevoir un mail de validation lorsque je passe une commande afin de m'avertir que ma 			      commande a bien été enregistrée et envoyée.
 - ### Description
@@ -153,7 +137,7 @@
 	- Gaetan Leplae
 	- Antoine Geonet
 
-## Aperçu d'avant et d'après mastering par genre
+## 17 .Aperçu d'avant et d'après mastering par genre
 - ### Objectif
 	- En tant que visiteur, j'aimerais avoir un aperçu de genres diffèrent de musique avant et après le mastering afin de voir la maitrise des différents genre d'Electric city.
 - ### Description
@@ -166,7 +150,7 @@
 	- Basil Huwart
 	- Antoine Geonet
 
-## Présentation du studio
+## 18 .Présentation du studio
 - ### Objectif
 	- En tant que visiteur, j'aimerais en apprendre plus sur l'histoire du studio d'Electric city afin d'en découvrir plus sur eux. 
 - ### Description
@@ -178,7 +162,7 @@
 	- Gaetan Leplae
 	- Antoine Geonet
 
-## ChatBot
+## 19. ChatBot
 - ### Objectif
 	- En tant que visiteur, j'aimerais pouvoir poser des question en temps réel afin d'avoir une réponse le plus vite possible à moindre effort.
 - ### Description
@@ -189,7 +173,7 @@ Story points: 10
 - ### Auteur
 	- Gaetan Leplae
 
-## Statistiques du site
+## 20. Statistiques du site
 - ### Objectif
 	- En tant qu'administrateur, j'aimerais avoir des statistiques sur différentes données du site et de mes clients afin d'avoie une vue d'ensemble sur diverses informations
 - ### Description
@@ -201,7 +185,7 @@ Story points: 10
 	- Gaetan Leplae
 	- Basil Huwart
 
-## Suppression du compte client
+## 21. Suppression du compte client
 - ### Objectif
 	- En tant que client, j'aimerais pouvoir supprimer mon compte afin qu'il n'ai plus accès a mes données utilisateur
 - ### Description
@@ -213,7 +197,7 @@ Story points: 10
 	- Gaetan Leplae
 	- Antoine Geonet
 	
-## Confirmation de suppression du compte
+## 22 .Confirmation de suppression du compte
 - ### Objectif
 	- En tant que client, j'aimerais avoir une confirmation lors de la suppression de mon compte afin de ne pas me tromper et supprimer mon compte par erreur
 - ### Description
@@ -224,7 +208,7 @@ Story points: 10
 - ### Auteur
 	- Gaetan Leplae
 	
-## Pop up pour les cookies
+## 22. Pop up pour les cookies
 - ### Objectif
 	- En tant que admin, j'aimerais que les visiteurs qui viennent sur le site reçoivent un pop up pour les cookies afin de demander leur autorisation d'enregistrer les données utilisateur.
 - ### Description
@@ -235,7 +219,7 @@ Story points: 10
 - ### Auteur
 	- Gaetan Leplae
 
-## Menu page principale
+## 23. Menu page principale
 - ### Objectif
 	- En tant que visiteur, j'aimerais avoir un menu dès que j'entre sur le site afin de me déplacer plus facilement sur le site ainsi que de voir ce que propose le site.
 - ### Description
@@ -246,7 +230,7 @@ Story points: 10
 - ### Auteur
 	- Gaetan Leplae
 
-## Information complémentaire dans le pied de page
+## 24. Information complémentaire dans le pied de page
 - ### Objectif
 	- En tant que visiteur, j'aimerais que en pied de page du site, il y ai différentes information complémentaire afin de retrouver des informations plus vites, sans devoir chercher partout sur le site.
 - ### Description
@@ -257,7 +241,7 @@ Story points: 10
 - ### Auteur
 	- Gaetan Leplae
 
-## Agenda de réservation de rdv
+## 25.Agenda de réservation de rdv
 - ### Objectif
 	- En tant que utilisateurs connecté, j'aimerais pouvoir prendre rendez-vous avec Electric city en choisissant le nombre de track que je souhaite masteriser afin de participer et donner mon feedback directement.
 - ### Description
@@ -269,7 +253,7 @@ Story points: 10
 	- Martin Hayot
 	- Antoine Geonet
 	
-## Playlist api Spotify
+## 26. Playlist api Spotify
 - ### Objectif
 	- En tant que visiteur, j'aimerais pouvoir voir et écouter une playlist comprenant les tracks réaliser par Electric city afin d'avoir une estimation des capacités de ceux-ci.
 - ### Description
@@ -280,7 +264,7 @@ Story points: 10
 - ### Auteur
 	- Martin Hayot
 	
-## Présentation de l'Equipe
+## 27. Présentation de l'Equipe
 - ### Objectif
 	En tant que visiteur, j'aimerais voir une présentation de l'équipe d'Electric city afin de voir une description générale de qu'ils sont.
 - ### Description
@@ -291,7 +275,7 @@ Story points: 10
 - ### Auteur
 	- Martin Hayot
 	
-## Commande de mastering
+## 28. Commande de mastering
 - ### Objectif
 	- En tant qu'utilisateur connecté, j'aimerais pouvoir commander un master afin que mon/mes morceau(x) puisse être masterisé(s).
 - ### Description
@@ -303,7 +287,7 @@ Story points: 10
 	- Martin Hayot
 	- Antoine Geonet
 
-## Page FAQ
+## 29. Page FAQ
 - ### Objectif
 	En tant que visiteur, j'aimerais pouvoir avoir accès à une page qui regroupe les FAQ afin que je puisse trouver réponse à mes questions.
 - ### Description
@@ -314,7 +298,7 @@ Story points: 10
 - ### Auteur
 	- Martin Hayot
 	
-## Finalisation de la commande
+## 30. Finalisation de la commande
 - ### Objectif
 	- En tant que client, j'aimerais pouvoir finaliser la commande lorsque je n'ai plus de feedback à donner afin de recevoir le master final de mon track.
 - ### Description
@@ -325,7 +309,7 @@ Story points: 10
 - ### Auteur
 	- Martin Hayot
 	
-## Localisation du studio
+## 31. Localisation du studio
 - ### Objectif
 	- En tant que visiteur/client, j'aimerais pouvoir voir où se trouve le studio et les meilleurs façon d'y aller afin de m'y rendre plus facilement.
 - ### Description
@@ -336,7 +320,7 @@ Story points: 10
 - ### Auteur
 	- Martin Hayot
 	
-## Liens réseaux sociaux
+## 32. Liens réseaux sociaux
 - ### Objectif
 	- En tant que visiteur, j'aimerais avoir accès à des liens qui amènent sur les pages respectives des différents réseaux sociaux d'Electric city afin de pouvoir accéder facilement à ceux-ci.
 - ### Description
@@ -347,7 +331,7 @@ Story points: 10
 - ### Auteur
 	- Martin Hayot
 	
-## Mail de validation d'inscription
+## 33.Mail de validation d'inscription
 - ### Objectif
 	- En tant qu'utilisateur, j'aimerais recevoir un mail de confirmation lorsque je m'inscrit afin de garder une trace de mon inscription.
 - ### Description
@@ -358,7 +342,7 @@ Story points: 10
 - ### Auteur
 	- Martin Hayot
 
-## Darkmode
+## 34.Darkmode
 - ### Objectif
   - En tant que client, j'aimerai avoir un site en mode sombre afin de ne pas abimer mes yeux
 - ### Description
@@ -366,7 +350,7 @@ Story points: 10
 - ### Auteur
     -  Basil Huwart
 
-## Etat de l'avancement
+## 35 Etat de l'avancement
 - ### Objectif
   - En tant que client, j'aimerai avoir dans mon espace utilisateur, des informations sur l'avancement de ma commande afin de savoir si je serai bien servi dans les temps imparti.
 - ### Description
@@ -374,7 +358,7 @@ Story points: 10
 - ### Auteur
     -  Basil Huwart
 
-## Etat de l'avancement
+## 36 format audio
 - ### Objectif
   - En tant que client, j'aimerai recevoir mes pistes audio dans le format voulu. 
  - ### Description
@@ -382,10 +366,15 @@ Story points: 10
 - ### Auteur
     -  Basil Huwart
 
-## Etat de l'avancement
+## 37 appréciation client
 - ### Objectif
   - En tant qu'administrateur, j'aimerai avoir un interface qui me permet de recevoir des feedbacks des clients pour avoir leurs ressentis et pour pouvoir afficher les notes positives afin de m'améliorer et de pouvoir montrer aux futurs potentiels clients des preuves de la qualité de mon service.
   - ### Description
 	  - fonctionnalité qui permettra lors du reçu de la commande, au client de mettre un commentaire et un avis sur la qualité du service et de la commande.
 - ### Auteur
     -  Basil Huwart
+
+## 38 feedback preview
+## 39 finalisé la commande
+## 40 espace client
+## 41 Espace admin
