@@ -1,22 +1,22 @@
 
-Sur la page About, il y aura une brève description pour chaque personne constituant l'équipe d'Electric city.
+Une page sera dédiée pour la présentation d'Electric city. Plusieurs photos seront parsemées sur le sites pour montrer le studio et les équipements.
 
 
 # Description, intérêt et objectif
 
-Une page présentant l'équipe d'Electric city avec chaque membre et son rôle dans la société. L'intérêt est de rendre le site plus humain pour l'utilisateur qui voit les visages des personnes qui travaillent pour la société. L'objectif est que le visiteur et potentiel client pourra voir qui travaillera sur ses commandes si il décide d'acheter une track audio.
+Une page présentant l'équipement d'Electric city avec chaque instrument et son rôle dans le mixage. L'intérêt est de rendre le site plus humain pour l'utilisateur qui voit les outils utilisés des personnes qui travaillent chez Electric city. L'objectif est que le visiteur et potentiel client pourra voir comment et avec quoi travaille Electric city si le client décide d'acheter une track audio.
 
 
 # Critères d'acceptation
 
 Mise en forme simple et efficace d'une page web contenant:
- 1. Chaque membre de l'équipe avec une photo.
- 2. Son rôle dans la société.
- 3. Une photo de l'équipe au complet.
+ 1. Chaque appareil utilisé avec une photo.
+ 2. Son rôle dans le processus de mixage.
+ 3. Une photo de l'équipement au complet.
 
 ## Validations fonctionnelles spécifiques à la US
 
-Lorsque l'utilisateur clique sur l'onglet About, il est redirigé vers une page de présentation de l'équipe avec un texte et des photos présentant les membres de l'équipe d'Electric city et leur rôle dans la société.
+Lorsque l'utilisateur clique sur l'onglet About, il est redirigé vers une page de présentation de l'équipement avec un texte et des photos présentant les différent instruments d'Electric city et leur rôle.
 
 ## Validations génériques
 
@@ -39,7 +39,7 @@ Par ex :
 La page est accessible depuis la page principale en cliquant sur l'onglet About
 
 ## Maquettes
-
+![](https://www.figma.com/file/GGdIKVlsioplNxwo0hcndN/pres-equipe?node-id=0%3A1&t=rrGUOrGCTOyZLpXm-1)
 # Dépendances techniques
 
 ## Prérequis
