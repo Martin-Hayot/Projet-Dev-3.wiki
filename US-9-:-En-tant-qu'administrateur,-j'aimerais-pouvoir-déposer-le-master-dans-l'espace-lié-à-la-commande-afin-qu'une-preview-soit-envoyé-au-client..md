@@ -1,16 +1,12 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+Dans l'espace admin, dans l'espace des commandes, si on clique sur une commande ça nous envoie sur la page correspondante de celle-ci et permet de déposer un fichier son qui sera directement envoyé dans l'espace client correspondant.
 
 # Critères d'acceptation
-
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
-
+- Si on clique sur une commande, ça nous envoie sur la bonne page.
+- On peut déposer un fichier son dans l'endroit dédié.
+- Seulement certain format sont accepté pour éviter une erreur.
+- Quand on clique sur le bouton submit, le mix est envoyé au bon client et il peut accéder à une preview
 ## Validations fonctionnelles spécifiques à la US
 
 [Par exemple : 
@@ -70,4 +66,4 @@ Par ex :
 ... 
 
 + Estimation du temps de réalisation
-
+Story point : 40
