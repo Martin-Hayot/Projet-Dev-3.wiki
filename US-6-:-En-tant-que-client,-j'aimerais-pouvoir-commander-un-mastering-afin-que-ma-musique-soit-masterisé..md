@@ -69,3 +69,4 @@ Par ex :
 ... 
 
 + Estimation du temps de réalisation
+Story point : 100
