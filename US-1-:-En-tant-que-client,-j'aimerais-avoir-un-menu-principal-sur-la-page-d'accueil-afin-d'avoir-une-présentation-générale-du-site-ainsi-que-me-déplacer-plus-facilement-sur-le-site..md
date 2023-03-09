@@ -5,7 +5,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 # Description, intérêt et objectif
   - Sur la page d'accueil, il y a un menu qui reprend les différentes pages disponible sur le site. Sur chaque nom de page différente , lorsque l'on 
     appuie dessus cela nous redirige directement vers la page souhaité.
-[Explication détaillée de la fonctionnalité]
+  - L'intérêt est d'avoir une vue d'ensemble du site ainsi que facilité l'accès aux différentes partie du site. 
 
 
 # Critères d'acceptation
