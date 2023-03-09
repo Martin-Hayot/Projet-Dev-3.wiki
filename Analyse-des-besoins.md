@@ -26,6 +26,16 @@ Les prestataires sont :
 Etudiants à l'Ephec en Bac 2 de la section technologies de l'informatique.
 
 ## Demandes fonctionnelles
+  - Le site doit être disponible en 3 langues (Anglais, Néerlandais et français)
+  - Le site contient la présentation de l'équipe, du studio et de l'équipement.
+  - Le site contient un espace client et admin.
+  - Il faut que le client puisse commander des masters.
+  - Il faut que le client puisse prendre rendez-vous irl.
+  - Il faut que le SEO soit pris en compte lors de la création du site.
+  - Le site doit contenir la localisation du studio
+  - Dans l'espace client, il y a la liste des commandes et on peut voir leur information et leur états.
+  - Dans l'espace admin, il y a la liste des commandes des clients et l'administrateur des commmandes
+ 
 
 ## Contraintes
 - Le site doit être disponible en Français, Anglais, Néerlandais.
