@@ -40,7 +40,7 @@ La page est accessible depuis la page principale en cliquant sur le mot-clé con
 
 ## Maquettes
 
-# Dépendances techniques
+<img width="444" alt="image" src="https://user-images.githubusercontent.com/116923453/223954615-9918d54e-4ab1-4704-af03-335eb0369912.png">
 
 ## Prérequis
 
