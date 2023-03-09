@@ -68,5 +68,6 @@ Par ex :
 - Tâche 2
 ... 
 
-+ Estimation du temps de réalisation
+## Estimation du temps de réalisation
+- Story point : 40
 
