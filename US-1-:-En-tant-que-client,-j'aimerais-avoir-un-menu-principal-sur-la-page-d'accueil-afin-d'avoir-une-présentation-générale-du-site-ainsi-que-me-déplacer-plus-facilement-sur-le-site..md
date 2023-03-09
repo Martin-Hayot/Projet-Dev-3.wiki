@@ -3,7 +3,8 @@
 Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
-
+  - Sur la page d'accueil, il y a un menu qui reprend les différentes pages disponible sur le site. Sur chaque nom de page différente , lorsque l'on 
+    appuie dessus cela nous redirige directement vers la page souhaité.
 [Explication détaillée de la fonctionnalité]
 
 
