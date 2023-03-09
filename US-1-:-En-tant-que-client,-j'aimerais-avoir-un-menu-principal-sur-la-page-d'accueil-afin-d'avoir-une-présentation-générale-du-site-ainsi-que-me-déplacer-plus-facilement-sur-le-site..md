@@ -10,43 +10,23 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Critères d'acceptation
   - Les différents noms de pages se retrouve sur le menu
-  - 
+  - L'ergonomie est simple et bien agencé
 
 ## Validations fonctionnelles spécifiques à la US
-
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+  - Lors du clique sur un des noms de pages, cela redirige sur le nom de page souhaité. 
 
 ## Validations génériques
   * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-  * Le taux de couverture de test de la US est de min XX %
+  * Le taux de couverture de test de la US est de min 85 %
   * Le client a testé lui-même la US et l'a validée
   * Au moins un autre développeur a fait une "review de code"
   * Le code de la US est déployé sur la branche production
   * La documentation de la US est réalisée
-  * ... ]
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
-
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
-* Le client a testé lui-même la US et l'a validée
-* Au moins un autre développeur a fait une "review de code"
-* Le code de la US est déployé sur la branche production
-* La documentation de la US est réalisée
-* ... ]
-
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+  - Directement sur la page d'accueil du site. Il y a tout en haut un menu.
 
 ## Maquettes
 
