@@ -6,7 +6,6 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Martin Hayot | Martin-Hayot | [Lien US] | [Lien US] 
 Gaetan Leplae | Gaetan2002 | [Lien US] | [Lien US] 
-Emilien Perremans | EmilienPerremans | [Lien US] | [Lien US] 
 Basil Huwart | bahuwart | [Lien US] | [Lien US] 
 Antoine Geonet | he202020 | [Lien US] | [Lien US] 
 
