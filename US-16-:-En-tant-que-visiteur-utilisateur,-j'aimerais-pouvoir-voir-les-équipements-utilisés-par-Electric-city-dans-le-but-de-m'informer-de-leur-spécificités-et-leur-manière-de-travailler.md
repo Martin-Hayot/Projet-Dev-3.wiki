@@ -39,7 +39,7 @@ Par ex :
 La page est accessible depuis la page principale en cliquant sur l'onglet About
 
 ## Maquettes
-<img width="310" alt="image" src="https://user-images.githubusercontent.com/116923453/223953335-4a819d0f-7322-45f3-9e3f-e38171755a7d.png">
+<img width="313" alt="image" src="https://user-images.githubusercontent.com/116923453/223953935-c8914643-1152-455f-b351-c9d72ee4e316.png">
 
 # Dépendances techniques
 
