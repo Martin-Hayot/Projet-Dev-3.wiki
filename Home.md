@@ -24,7 +24,7 @@ Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du s
 * Gestion du temps : Clockify
 * Planning : Trello
 * DB : Maria DB
-* Design : Mui / Figma
+* Design : Tailwind css / Figma
 
 ## Site du projet
 
