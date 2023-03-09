@@ -1,15 +1,16 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+L'administrateur doit se connecter avec un compte utilisateurs pour accéder à l'espace administrateur. Dans cet espace, il y a l'onglet commande qui permette de traiter les commandes.
+Chaque commande a un état (pas en cours, en cours, terminé).
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+- On peut se connecter en tant qu'admin et avoir les droits adéquat.
+- il y a un bouton qui permette d'aller dans l'espace admin.
+- On peut cliquer sur l'onglet commandes et ça nous envoie à la page des commandes client.
+- Les commandes client sont trié par date ordre croissant(ancien a nouveau).
+- On peut trier les commandes en fonction de leur état.
+- Si on clique sur une commande on est envoyé sur la page de la commande et elle contient toutes les informations.
 
 ## Validations fonctionnelles spécifiques à la US
 
