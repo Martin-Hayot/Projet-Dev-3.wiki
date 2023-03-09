@@ -8,11 +8,12 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 
 # Critères d'acceptation
-  - 
-  - 
+  - Un formulaire d'inscription avec juste l'essentiel
+  - Formulaire ergonomique
+  - Option de se connecter ou s'inscrire
 
 ## Validations fonctionnelles spécifiques à la US
-  -  
+  -  Quand je clique sur le bouton/option s'inscrire, un formulaire d'inscription apparait
 
 ## Validations génériques
   * La US est couverte par plusieurs tests unitaires, et tous les tests passent
@@ -25,7 +26,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 # Apparence / Layout
 
 ## Emplacement
-  - Directement sur la page d'accueil du site. Il y a tout en haut un menu.
+  - Tout en haut a droite.
 
 ## Maquettes
 
