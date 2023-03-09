@@ -1,15 +1,15 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Dans l'espace client, il y a un onglet rendez-vous qui m'envoie sur le calendrier. Je peux y voir les dates disponibles et je peux choisir le nombre de track que je veux dans la limite qu'un track prends environ 1h15.
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+- Je peux accéder à la section rendez-vous.
+- Je peux voir les dates disponible
+- Pour chaque date, en prenant en compte qu'un master dure environ 1h15, je peux choisir un nombre adéquat de morceaux à masteriser en fonction du temps disponible.
+- Je peux voir le prix final et finaliser le rendez-vous.
+- Le rendez-vous est bien accepté et est visible dans l'espace admin et l'espace client correspondant.
 
 ## Validations fonctionnelles spécifiques à la US
 
@@ -39,7 +39,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Pour y accéder, il faut être connecté. On y accède depuis l'espace client, dans l'onglet rendez-vous.
 
 ## Maquettes
 
