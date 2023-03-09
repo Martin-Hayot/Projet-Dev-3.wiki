@@ -1,15 +1,14 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+Dans l'espace client, il y a un onglet mastering qui reprends toute les commandes effectué, quel soit terminé ou en cours. On peut les trier par activité (en cours, terminé) ou par date. Je peux cliquer sur chacune des commandes pour voir leur informations spécifique et récupérer le master si terminée.
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+- Je peux accéder à l'onglet mastering.
+- Mes commandes s'affiche toutes et les états de celle-ci sont correct.
+- Je peux cliquer sur chacune, ce qui m'envoie sur sa page.
+- Les informations liées à la commande sont correct.
+- Je peux récupérer le master si la commande est finalisé.
 
 ## Validations fonctionnelles spécifiques à la US
 
