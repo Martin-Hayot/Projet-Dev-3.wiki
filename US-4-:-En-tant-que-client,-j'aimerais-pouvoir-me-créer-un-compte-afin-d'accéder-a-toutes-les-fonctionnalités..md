@@ -30,7 +30,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+<img width="309" alt="image" src="https://user-images.githubusercontent.com/116923453/223957106-af5d0651-0c4e-4912-901f-2395113afbba.png">
 
 # Dépendances techniques
 
