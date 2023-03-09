@@ -36,6 +36,7 @@ Par ex :
 La carte Google maps est accessible depuis le footer de la page principale.
 
 ## Maquettes
+<img width="314" alt="image" src="https://user-images.githubusercontent.com/116923453/223955053-a3d9b483-6b71-4b6f-b7cb-fc719b773576.png">
 
 # Dépendances techniques
 
