@@ -39,7 +39,7 @@ Par ex :
 La page est accessible depuis la page principale en cliquant sur l'onglet Client
 
 ## Maquettes
-
+<img width="310" alt="image" src="https://user-images.githubusercontent.com/116923453/223953674-2750e82d-7021-4e1d-b679-3b48ec60b9a8.png">
 # Dépendances techniques
 
 ## Prérequis
