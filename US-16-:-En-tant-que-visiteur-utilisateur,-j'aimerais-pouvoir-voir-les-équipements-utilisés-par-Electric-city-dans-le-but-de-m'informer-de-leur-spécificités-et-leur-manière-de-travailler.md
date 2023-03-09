@@ -39,7 +39,8 @@ Par ex :
 La page est accessible depuis la page principale en cliquant sur l'onglet About
 
 ## Maquettes
-![](https://www.figma.com/file/GGdIKVlsioplNxwo0hcndN/pres-equipe?node-id=0%3A1&t=rrGUOrGCTOyZLpXm-1)
+<img width="310" alt="image" src="https://user-images.githubusercontent.com/116923453/223953335-4a819d0f-7322-45f3-9e3f-e38171755a7d.png">
+
 # Dépendances techniques
 
 ## Prérequis
