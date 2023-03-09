@@ -1,15 +1,14 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+Dans l'espace client, dans l'onglet Mastering, je peux cliquer sur le bouton "nouvelle commande" qui m'envoie sur un formulaire où je peux choisir le nombre de morceaux que je souhaite masteriser ainsi que le type de master pour avoir une preview du prix associé au service demandé. Une fois la commande passé, je peux déposer les fichiers audios pour qu'ils puissent être traité par Electric city. 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+- le bouton "nouvelle commande" m'envoie bien sur la page contenant le formulaire de commande.
+- je peux choisir le nombre de morceaux que je souhaite masteriser. 
+- Les différents types de mastering sont disponibles.
+- Une fois la commande faite je peux déposer mes fichiers audio.
+- la commande est visible dans l'espace client et admin.
 
 ## Validations fonctionnelles spécifiques à la US
 
