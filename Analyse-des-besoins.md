@@ -52,7 +52,12 @@ mettre au point l’avancement et récupérer d’éventuels commentaires.
 ## MVP
 Un MVP (aussi appelé « Minimum Viable Product ») sera fourni au client. 
 Ce prototype contiendra des fonctionnalités très basiques mais déjà 
-fonctionnelles.
+fonctionnelles. Ce MVP contiendra une liste de fonctionnalité que nous allons décrire ci-dessous (design non compris) : 
+- Page d'accueil avec menu de navigation fonctionnel 
+- La structure principale des différentes pages du site vitrine (Home, about, contact)
+- Système de login utilisateur et admin
+- Espace client fonctionnelle (commande, rdv)
+- Espace admin fonctionnelle (traitement de commande)
 
 # Contacts avec le client
 
