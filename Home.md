@@ -52,7 +52,7 @@ Les réunions avec le client sont décidés toute les deux semaines selon les di
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Nous utilisons Trello et discord pour nous organiser. Trello pour le suivit des tâches, leur avancement et leur affectation. Discord pour nous coordonner et organiser nos réunions. Nous utilisons aussi clockify pour mesurer le temps mit pour les tâches effectuées et pour les réunions.
 
 ## Autres outils
 
