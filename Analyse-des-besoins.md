@@ -20,7 +20,7 @@ Les clients sont Arnaud Guerry et Alan Ward (Owner d'Electric city), Alessandro 
 Les prestataires sont :
 - Martin Hayot
 - Gaetan Leplae
-- Emilien Perremans
+- Antoine Geonet
 - Basil Huwart
 
 Etudiants à l'Ephec en Bac 2 de la section technologies de l'informatique.
