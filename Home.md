@@ -14,7 +14,22 @@ Antoine Geonet | he202020 | [Lien US] | [Lien US]
 
 Monsieur Guerry souhaite faire la refonte du site d'Electric city. Actuellement, leur site présente le studio d'Electric city. Il permet de développer leur visibilité sur internet, ainsi que de les contacter plus facilement.
 
-Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du site. Ensuite, Il s'agira de développer une interface entre Electric city et ses clients pour pouvoir interagir entre eux directement depuis le site.
+Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du site ainsi que rajouter et mettre à jour le contenu. Ensuite, Il s'agira de développer une interface entre Electric city et ses clients pour pouvoir interagir entre eux directement depuis le site.
+
+Cet interface ce présentera sous forme d'espace client et d'espace admin : 
+- L'espace client sera une page accessible si connecté/inscrit au site. Il pourra grâce à cet espace : 
+  - Commander des masters
+  - Voir ses commandes et accéder au détails de celles-ci
+  - Prendre rendez-vous grâce à un agenda
+  - Accéder au information de son compte et le supprimer
+- L'espace admin sera une page accessible si connecté avec un compte admin. Il pourra grâce à cet espace : 
+  - Voir les commandes des client et les informations relatives à celles-ci
+  - voir les rendez-vous
+  - voir les statistiques relative au site
+  - déposer le mix d'une commande
+
+Des notifications par mail seront envoyé pour notifier de chaque étape d'une commande pour le client et l'administrateur lié à la commande.
+  
 
 ## Technologies choisies
 
