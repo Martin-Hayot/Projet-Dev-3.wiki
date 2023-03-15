@@ -63,7 +63,7 @@ Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage que auc
 
 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Le back end écoute sur un certains port. Si une requête est réceptionner, on parcours le fichier "app.js" à la recherche de l'endpoint. Si rien n'est trouvé, une erreur est renvoyée. Dans le cas contraire, le back end va ensuite remonté vers le fichier de traitement de l'endpoint (stocké dans le dossier "routes"). Une fois cela fait, le traitement sera exécuter (demande de datas de la DB, changement d'états …) puis une réponse sera renvoyée sous format Json.
 
 # API
 
@@ -71,9 +71,16 @@ Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage que auc
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : MongoDB
 
-1. Justification du choix 
+Nous avons choisi de partir sur une base de données nosql notamment dû à nos choix technologiques et aux contraintes du client. En effet, les bases de données nosql permettent plus facilement de manipuler des données non conventionnelles tel que des pistes audio, ce que l'on doit implémenter dans le cadre des demandes du client. De plus les base de données nosql possèdent l'avantage d'avoir une structure de données plus facilement modifiable.
+
+Donc nous avons choisi MongoDB. L'un des choix les plus populaire dans les nombreux choix de base de données nosql. MongoDB possède l'avantage d'être très facilement pris en main par des non initiés et surtout il dispose d'une excellente comptabilité avec les technologies backend que nous utilisons. Node.js et Express.js fonctionnent parfaitement avec MongoDB, c'est pourquoi beaucoup de spécialiste la recommande lors d'une utilisation avec Node.js.
+Cette bonne comptabilité entre Node.js et MongoDB est notamment due au fait que MongoDB stock ses données sous format JSON, format natif de javascript qui est le langage avec lequel MongoDB est construit.
+
+Les bases de données nosql ont aussi des défauts mais cela n'impacte pas notre site car:
+* Les relations sont moins solides, mais comme nous aurons peu de dépendance, ce problème est minimal.
+* La documentation sql est plus large et mieux référencée, ce qui permet de facilement trouver des solutions à des potentiels problèmes. Mais dans le cas de MongoDB, sa facilité d'implémentation et sa bonne synchronisation avec Node.js compense ce problème.
 
 2. Diagrammes
 
