@@ -33,8 +33,8 @@ Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du s
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/Ehl0TXaV/suivi-des-us-et-t%C3%A2ches)
+* [Gestionnaire de temps](https://app.clockify.me/dashboard)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
