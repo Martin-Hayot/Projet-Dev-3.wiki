@@ -63,7 +63,13 @@ Les réunions avec le client sont décidés toute les deux semaines selon les di
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Lors de ce projet, nous allons utiliser l'outil git flow. Cet outil va nous permettre de définir un cadre de travail solide car il permet d'avoir une utilisation de git plus avancé. 
+Voici les différentes branches de notre projet : 
+- master : branche destiné à la production/déploiement.
+- hotfixes : branche destiné à réparer rapidement les bugs de la branche master.
+- release : branche destiné à préparer et rendre stable une nouvelle version du projet.
+- develop : branche de travail peu stable où l'on envoie les features terminé.
+- feature : branche pour travailler séparément sur les différentes features.
 
 ## Gestionnaire de tâches
 
