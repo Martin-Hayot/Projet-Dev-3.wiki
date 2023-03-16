@@ -63,7 +63,7 @@ Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage que auc
 
 4. Fonctionnement
 
-Le back end écoute sur un certains port. Si une requête est réceptionner, on parcours le fichier "app.js" à la recherche de l'endpoint. Si rien n'est trouvé, une erreur est renvoyée. Dans le cas contraire, le back end va ensuite remonté vers le fichier de traitement de l'endpoint (stocké dans le dossier "routes"). Une fois cela fait, le traitement sera exécuter (demande de datas de la DB, changement d'états …) puis une réponse sera renvoyée sous format Json.
+Le back end écoute sur un certains port. Si une requête est réceptionner, on parcours le fichier "server.js" à la recherche de l'endpoint. Si rien n'est trouvé, une erreur est renvoyée. Dans le cas contraire, le back end va ensuite remonté vers le fichier de traitement de l'endpoint (stocké dans le dossier "routes"). Une fois cela fait, le traitement sera exécuter (demande de datas de la DB, changement d'états …) puis une réponse sera renvoyée sous format Json.
 
 # API
 
