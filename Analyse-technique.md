@@ -104,7 +104,20 @@ Les bases de données nosql ont aussi des défauts mais cela n'impacte pas notre
 **[Technologie(s) choisie(s)]**
 
 1. Justification du choix du framework JS
-Nous allons utiliser Vue JS pour notre framework frontend. Nous allons 
+
+Nous allons utiliser Vue JS pour notre framework frontend. Tout utilisons un framework js plutôt que du PHP car comme décrit ci-dessus dans la section des technologies backend, le développement en est grandement facilité, et la compatibilité est bien meilleur.
+Pourquoi ce choix ? : 
+- Légèreté et rapidité
+Vue est le framework le plus léger comparé à React et Angular. Comme nous avons la nécessité d'avoir un site performant pour le SEO, c'est un avantage à ne pas négliger.
+- Framework modulable
+Vue est un framework qui permet d'installer des fonctionnalités supplémentaire même en cours de projet. Etant donné que nous sommes toujours dans son apprentissage, cela permet plus de flexibilité.
+- Vue router
+Vue router permet de créer un site pseudo multipage, ce qui est une contrainte du client.
+- Simplicité d'apprentissage et documentation ultra détaillé
+Vue est le framework considéré le plus simple à apprendre. Il permet de facilement commencer un petit projet pour ensuite le transformer au fur et à mesure en projet plus conséquent.
+- Communauté grandissante
+Vue est un framework qui grandis très vite et commence à prendre de plus en plus de place dans le monde du développement web.Il est un des framework les plus aimé et possède une communauté très active, ce qui augmente les chances de trouver de l'aide sur internet et des trouver des librairies compatibles.
+
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code
