@@ -1,6 +1,8 @@
 # Architecture 
 
-![Diagramme](https://user-images.githubusercontent.com/113911495/225559369-61fdcd44-48cb-4945-88cd-c6856330b307.png)
+![Schéma d'architecture](https://user-images.githubusercontent.com/113911495/225561037-6d93fd9e-d6aa-4d92-bd00-c081b9ff4a78.png)
+
+
 
 [Explication textuelle du schéma]
 
