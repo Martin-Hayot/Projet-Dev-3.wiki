@@ -37,7 +37,7 @@ Des notifications par mail seront envoyé pour notifier de chaque étape d'une c
 * Frontend : Vue js
 * Gestion du temps : Clockify
 * Planning : Trello
-* DB : Maria DB
+* DB : Mongo DB
 * Design : Tailwind css / Figma
 
 ## Site du projet
