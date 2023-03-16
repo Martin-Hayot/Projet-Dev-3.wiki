@@ -122,7 +122,17 @@ Vue est un framework qui grandis très vite et commence à prendre de plus en pl
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+![structure-dossier-projet](https://user-images.githubusercontent.com/116266177/225554629-e79aa26e-78f4-4c3b-80a6-0cf048f5d9a3.png)
+- Le dossier serveur contient tous les fichiers nécessaire pour faire tourner le backend.
+  - Le dossier routes contient les différents endpoint de l'app
+  - Le dossier controllers contient toutes les fonctions à effectuer lors de la requête associé.  
+- Le dossier client contient tous les fichiers nécessaire pour faire tourner le frontend.
+  - Le dossier src contient : 
+    - Les components (contient des composants réutilisable sur tout le site)
+    - Les views (contient des fichiers vue qui équivalent aux différentes pages du site)
+    - Les assets : contient les éléments statique du site (images, logo, etc...)
+    - Le router : permet de proposer différentes vue en fonction d'un url.
+
 
 4. Apparence
 
