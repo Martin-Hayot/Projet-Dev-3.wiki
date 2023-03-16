@@ -49,7 +49,7 @@ Une autre alternative sérieuse est PHP.
 
 PHP est un langage qui seul peut déjà être utilisé coté backend avec des package comme WAMP qui permette de mettre un site sur pied très facilement et très rapidement. Aussi PHP, avec un framework comme symfonie, permet d'avoir un code bien organisé, facilement compréhensible et flexible. De plus, PHP est reconnu pour sa réutilisabilité, ses modules de connexion http et au base de données inclus nativement et sa rapidité pour charger des pages.
 
-Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage que aucun de nous maîtrisons pas et donc se lancer dans l'apprentissage de PHP ralentirait le début de notre projet. Il a aussi des problème notamment du à sa syntaxe qui est très permissive mais qui du coup peut entrainer facilement des failles de sécurité.
+Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage qu'aucun de nous ne maîtrisent et donc se lancer dans l'apprentissage de PHP ralentirait le début de notre projet. Il a aussi des problème notamment du à sa syntaxe qui est très permissive mais qui du coup peut entrainer facilement des failles de sécurité.
 
 
 2. Organisation du code
