@@ -102,7 +102,7 @@ Les bases de données nosql ont aussi des défauts mais cela n'impacte pas notre
 **[Technologie(s) choisie(s)]**
 
 1. Justification du choix du framework JS
-
+Nous allons utiliser Vue JS pour notre framework frontend. Nous allons 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code
