@@ -1,6 +1,6 @@
 # Architecture 
 
-[Schéma représentant l'architecture de l'application Web]
+![Diagramme](https://user-images.githubusercontent.com/113911495/225559369-61fdcd44-48cb-4945-88cd-c6856330b307.png)
 
 [Explication textuelle du schéma]
 
@@ -10,7 +10,7 @@
 
 Node.js est une plateforme logicielle très populaire dans le monde du développement. Node.js ne possède pas de code bloquant et la plupart du code est appelé avec des callbacks.
 
-### Avantages de Node.js :
+### Avantages de Node.js : 
 
 * L'utilisation de Javascript en Frontend et Backend, permet de partager du code entre les deux si nécessaire et d'éviter les erreurs de compatibilité. On évite des erreurs potentielles notamment du fait que JSON soit natif au Javascript
 * Node.js possède une grande capacité à gérer un grand nombre de requêtes/connexions, notamment persistantes.
