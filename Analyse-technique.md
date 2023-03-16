@@ -101,9 +101,7 @@ Les bases de données nosql ont aussi des défauts mais cela n'impacte pas notre
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
-
-1. Justification du choix du framework JS
+### 1. Justification du choix du framework JS
 
 Nous allons utiliser Vue JS pour notre framework frontend. Tout utilisons un framework js plutôt que du PHP car comme décrit ci-dessus dans la section des technologies backend, le développement en est grandement facilité, et la compatibilité est bien meilleur.
 Pourquoi ce choix ? : 
@@ -118,9 +116,11 @@ Vue est le framework considéré le plus simple à apprendre. Il permet de facil
 - Communauté grandissante
 Vue est un framework qui grandis très vite et commence à prendre de plus en plus de place dans le monde du développement web.Il est un des framework les plus aimé et possède une communauté très active, ce qui augmente les chances de trouver de l'aide sur internet et des trouver des librairies compatibles.
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+Dans un premier temps nous allons utiliser tailwind-css pour faire rapidement le style des pages. 
+Ensuite nous partirons sur SCSS pour faire le design final. Nous faisons ceci car le client ne nous a toujours pas donné de directives précise ce qui nous empêche de faire les styles des pages définitif.
 
-3. Organisation du code
+### 3. Organisation du code
 
 ![structure-dossier-projet](https://user-images.githubusercontent.com/116266177/225554629-e79aa26e-78f4-4c3b-80a6-0cf048f5d9a3.png)
 - Le dossier serveur contient tous les fichiers nécessaire pour faire tourner le backend.
@@ -134,10 +134,10 @@ Vue est un framework qui grandis très vite et commence à prendre de plus en pl
     - Le router : permet de proposer différentes vue en fonction d'un url.
 
 
-4. Apparence
+### 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
-5.  Fonctionnement
+### 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
