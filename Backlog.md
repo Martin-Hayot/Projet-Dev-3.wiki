@@ -54,5 +54,5 @@
 
 [US 6 : En tant que client, j'aimerais pouvoir commander un mastering afin que ma musique soit masterisé.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.)
 
-[US 7 : En tant que client, j'aimerais avoir accès à un historique des mes commandes afin de visualiser celle en cours, celle terminé et récupérer le mastering.](US 7 : En tant que client, j'aimerais avoir accès à un historique des mes commandes afin de visualiser celle en cours, celle terminé et récupérer le mastering.)
+[US 7 : En tant que client, j'aimerais avoir accès à un historique des mes commandes afin de visualiser celle en cours, celle terminé et récupérer le mastering.] (US 7 : En tant que client, j'aimerais avoir accès à un historique des mes commandes afin de visualiser celle en cours, celle terminé et récupérer le mastering.)
 
