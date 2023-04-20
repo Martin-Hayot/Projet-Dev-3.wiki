@@ -28,6 +28,8 @@ Cet interface ce présentera sous forme d'espace client et d'espace admin :
   - voir les statistiques relative au site
   - déposer le mix d'une commande
 
+Les concurrents, qui sont les autres studio de mastering, ne proposent que leur services et travaillent généralement par mails avec leur client. Voici la plus grosse différence avec ce projet car nous voulons pouvoir faciliter l'interaction en créant un espace client et admin. 
+
 Des notifications par mail seront envoyé pour notifier de chaque étape d'une commande pour le client et l'administrateur lié à la commande.
   
 
