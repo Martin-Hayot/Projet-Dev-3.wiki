@@ -4,7 +4,7 @@
 ![schema_architecture_projet_dev3 drawio](https://user-images.githubusercontent.com/94972132/233067239-7d972e6f-0758-453d-969b-a1c3120ea7b6.png)
 ## Explication du schéma d'architecture
 
-Un utilisateur peut se connecter s'il a accès à internet et à un browser que soit sur mobile ou ordinateur. Il peut faire une recherche et trouver le site web d'Electric city. Nous avons deux serveur, un serveur front-end et back-end. Le serveur front-end permet d'accéder au différentes pages du site et fais des requêtes au serveur backend pour récupérer des données depuis son api. Le serveur back-end contient une api qui permet de récupérer, ajouter, modifier, supprimer des données de la db ainsi que de s'occuper des tâches plus lourde afin que le site soit toujours rapide côté client.
+Un utilisateur peut se connecter s'il a accès à internet et à un browser que soit sur mobile ou ordinateur. Il peut faire une recherche et trouver le site web d'Electric city. Nous avons deux serveur, un serveur API et le serveur backend. Le serveur API contient une api qui permet de récupérer, ajouter, modifier, supprimer des données de la db ainsi que de s'occuper des tâches plus lourde afin que le site soit toujours rapide côté client. Le serveur backend contient la base de données ainsi que l'hébergement du site en lui-même.
 
 # Backend
 
