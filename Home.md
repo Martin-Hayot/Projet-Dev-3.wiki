@@ -36,10 +36,10 @@ Des notifications par mail seront envoyé pour notifier de chaque étape d'une c
 ## Technologies choisies
 
 * Backend : Nodejs / Express js
-* Frontend : Vue js
+* Frontend : Nuxt 3
 * Gestion du temps : Clockify
 * Planning : Trello
-* DB : Mongo DB
+* DB : Postgres SQL
 * Design : Tailwind css / Figma
 
 ## Site du projet
