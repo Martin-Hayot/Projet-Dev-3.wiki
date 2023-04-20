@@ -61,11 +61,6 @@ Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage qu'aucu
   - Le dossier routes contient les différents endpoint de l'app
   - Le dossier controllers contient toutes les fonctions à effectuer lors de la requête associé.  
 - Le dossier client contient tous les fichiers nécessaire pour faire tourner le frontend.
-  - Le dossier src contient : 
-    - Les components (contient des composants réutilisable sur tout le site)
-    - Les views (contient des fichiers vue qui équivalent aux différentes pages du site)
-    - Les assets : contient les éléments statique du site (images, logo, etc...)
-    - Le router : permet de proposer différentes vue en fonction d'un url.
 
 3. Diagramme de classes UML
 
@@ -101,7 +96,14 @@ Les bases de données nosql ont aussi des défauts mais cela n'impacte pas notre
 
 # Frontend 
 
-### 1. Justification du choix du framework JS
+### 1. (New) Justification du choix du framework JS
+
+Nous allons utiliser Nuxt 3 pour notre framework frontend. Nous sommes au départ parti sur du vue mais nous nous sommes rendu compte qu'une SPA pour le SEO était très mauvais. Nous devions donc partir sur un framework avec un système de rendu qui puisse bien marcher pour le SEO. C'est dans cet optique que nous sommes parti sur Nuxt 3 car ils proposent un système de rendu qui s'appellent Universal Rendering. Cela permet d'avoir le même UX qu'une SPA tout en étant tout à fait optimiser pour le SEO, et aussi en étant léger et rapide. Cela nous a demandé de changer de framework ce qui étaient une grosse perte de temps car il fallait apprendre cet techno en plus. Cependant, le gain de temps et la structure que propose Nuxt nous fera gagner du temps plus tard dans le projet.
+
+Nuxt 3 propose une structure de projet fixe et déterminé, ce qui permet de bien déstructurer son code et de pas tout mélanger.
+Nuxt propose aussi plein de modules pour améliorer son application 
+
+### 1. (Old) Justification du choix du framework JS
 
 Nous allons utiliser Vue JS pour notre framework frontend. Tout utilisons un framework js plutôt que du PHP car comme décrit ci-dessus dans la section des technologies backend, le développement en est grandement facilité, et la compatibilité est bien meilleur.
 Pourquoi ce choix ? : 
@@ -117,21 +119,8 @@ Vue est le framework considéré le plus simple à apprendre. Il permet de facil
 Vue est un framework qui grandis très vite et commence à prendre de plus en plus de place dans le monde du développement web.Il est un des framework les plus aimé et possède une communauté très active, ce qui augmente les chances de trouver de l'aide sur internet et des trouver des librairies compatibles.
 
 ### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
-Dans un premier temps nous allons utiliser tailwind-css pour faire rapidement le style des pages. 
-Ensuite nous partirons sur SCSS pour faire le design final. Nous faisons ceci car le client ne nous a toujours pas donné de directives précise ce qui nous empêche de faire les styles des pages définitif.
-
-### 3. Organisation du code
-
-![structure-dossier-projet](https://user-images.githubusercontent.com/116266177/225554629-e79aa26e-78f4-4c3b-80a6-0cf048f5d9a3.png)
-- Le dossier serveur contient tous les fichiers nécessaire pour faire tourner le backend.
-  - Le dossier routes contient les différents endpoint de l'app
-  - Le dossier controllers contient toutes les fonctions à effectuer lors de la requête associé.  
-- Le dossier client contient tous les fichiers nécessaire pour faire tourner le frontend.
-  - Le dossier src contient : 
-    - Les components (contient des composants réutilisable sur tout le site)
-    - Les views (contient des fichiers vue qui équivalent aux différentes pages du site)
-    - Les assets : contient les éléments statique du site (images, logo, etc...)
-    - Le router : permet de proposer différentes vue en fonction d'un url.
+Nous allons utiliser tailwind css pour faire rapidement le style des pages. 
+Nous faisons ceci car le client ne nous a toujours pas donné de directives précise ce qui oblige à être très flexible sur le style des pages.
 
 
 ### 4. Apparence
