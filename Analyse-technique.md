@@ -77,7 +77,7 @@ Le back end écoute sur un certains port. Si une requête est réceptionner, on 
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : MongoDB
+# (OLD) Base de données : MongoDB
 
 Nous avons choisi de partir sur une base de données nosql notamment dû à nos choix technologiques et aux contraintes du client. En effet, les bases de données nosql permettent plus facilement de manipuler des données non conventionnelles tel que des pistes audio, ce que l'on doit implémenter dans le cadre des demandes du client. De plus les base de données nosql possèdent l'avantage d'avoir une structure de données plus facilement modifiable.
 
