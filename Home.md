@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Martin Hayot | Martin-Hayot | [Lien US] | [Lien US] 
+Martin Hayot | Martin-Hayot | [Lien US](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-26-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e.) | [Lien US] 
 Gaetan Leplae | Gaetan2002 | [Lien US] | [Lien US] 
 Basil Huwart | bahuwart | [Lien US] | [Lien US] 
 Antoine Geonet | he202020 | [Lien US] | [Lien US] 
