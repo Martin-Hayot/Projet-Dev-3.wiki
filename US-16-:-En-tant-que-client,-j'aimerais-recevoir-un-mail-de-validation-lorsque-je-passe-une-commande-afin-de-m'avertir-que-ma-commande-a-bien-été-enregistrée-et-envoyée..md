@@ -56,11 +56,12 @@ A définir
 
 ## Librairies
 
-A définir
+Nodemailer
 
 ## Impact sur la DB
 
-A priori pas besoin de lecture de DB vu que l'envoie du mail se fait au moment de l'enregistrement de la commande.
+- Vérification de l'existence de la commande dans la db
+- Reprise des infos de la commande dans la db
 
 # Découpage en tâches
 
