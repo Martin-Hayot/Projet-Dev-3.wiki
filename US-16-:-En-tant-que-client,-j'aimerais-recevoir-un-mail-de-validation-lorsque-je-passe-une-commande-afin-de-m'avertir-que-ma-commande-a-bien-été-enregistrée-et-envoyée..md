@@ -52,7 +52,7 @@ Cette fonctionnalité est utilisé après qu'un client ait validé sa commande s
 
 ## Utilisation de l'API
 
-A définir
+- Route utilisée '/api/order/mail'
 
 ## Librairies
 
@@ -73,4 +73,10 @@ Nodemailer
 2h à 2h30 d'apprentissage
 
 Prévoir environ 8h d'implémentation maximum
+
+# Bilan
+
+Cette us n'était pas compliquée techniquement mais m'a quand même appris des nouvelles choses. Une des principale fonctionnalité que j'ai découvert était l'envoie de mail. Je n'avais jamais auparavant fait un système d'envoi de mail automatisé.
+
+Il y a toujours des améliorations possibles et je pense notamment qu'un popup avec peut-être un peu plus de détail serait mieux pour l'utilisation d'un client. Par exemple mettre un lien cliquable qui permet de renvoyer un mail si jamais le client ne l'a pas reçu.
 
