@@ -39,7 +39,7 @@ Des notifications par mail seront envoyé pour notifier de chaque étape d'une c
 * Frontend : Nuxt 3
 * Gestion du temps : Clockify
 * Planning : Trello
-* DB : Postgres SQL
+* DB : Postgres SQL /schema
 * Design : Tailwind css / Figma
 
 ## Site du projet
