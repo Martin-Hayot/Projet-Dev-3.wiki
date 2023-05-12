@@ -13,13 +13,9 @@ Dans l'espace client, il y a un onglet rendez-vous qui m'envoie sur le calendrie
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+- On ne peut que cliquer sur les dates qui ne sont pas encore passées.
+- Quand on clique sur le bouton comfirm cela envoie bien une requête qui contient les informations du user et de la date sélectionné.
+- Quand on clique sur une date c'est bien celle-ci qui est selectionné.
 
 ## Validations génériques
 
@@ -39,7 +35,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-Pour y accéder, il faut être connecté. On y accède depuis l'espace client, dans l'onglet rendez-vous.
+Pour y accéder, il faut être connecté. On y accède depuis l'espace client, dans l'onglet rendez-vous (appointments).
 
 ## Maquettes
 
@@ -49,19 +45,19 @@ Pour y accéder, il faut être connecté. On y accède depuis l'espace client, d
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+rien
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+Endpoint utilisé : POST /api/agenda/appointments --> Permet de stocker un nouveau rdv dans la db
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Aucune tout est fait en vue et le composant est rendu côté client.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Utilisation de la db en lecture et en écriture de la table Agenda qui contient la liste de tout les meetings et qui référence le user qui à fait la demande.
 
 # Découpage en tâches
 
