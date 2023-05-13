@@ -1,6 +1,4 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
+Le visiteur doit avoir accès à un interface qui lui permet d'envoyer un message à Electric city. ses messages sont accessible dans l'espace administrateur pour permettre à Electric city de les lire et d'y répondre au besoin.
 
 # Description, intérêt et objectif
   - Dans la page Contact, il y a un interface qui permet de contacter Electric city sans devoir passer par sa boite mail personnelle.
