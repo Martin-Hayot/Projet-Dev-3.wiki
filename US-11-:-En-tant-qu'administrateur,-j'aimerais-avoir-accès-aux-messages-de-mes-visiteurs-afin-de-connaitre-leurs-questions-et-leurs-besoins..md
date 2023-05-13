@@ -29,6 +29,7 @@ Le visiteur doit avoir accès à un interface qui lui permet d'envoyer un messag
 
 ## Maquettes
 
+![Capture d’écran 2023-05-13 221925](https://github.com/Martin-Hayot/Projet-Dev-3/assets/116923453/d9d95e3e-f19d-4304-8e77-fcb31c250e3c)
 
 
 # Dépendances techniques
