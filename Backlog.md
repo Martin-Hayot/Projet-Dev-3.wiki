@@ -16,7 +16,7 @@
 
 [US 10 : En tant que client, j'aimerais avoir accès à une preview du master afin de donner mon feedback et demander une modification si besoin.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-10-:-En-tant-que-client,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-preview-du-master-afin-de-donner-mon-feedback-et-demander-une-modification-si-besoin.)
 
-[US 11 : En tant qu'administrateur, j'aimerais avoir accès aux messages de mes visiteurs afin de connaitre leurs questions et leurs besoins.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-pouvoir-savoir-leurs-questions-et-leurs-besoins.)
+[US 11 : En tant qu'administrateur, j'aimerais avoir accès aux messages de mes visiteurs afin de connaitre leurs questions et leurs besoins.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.)
 
 [US 12 : En tant que client j'aimerais pouvoir finaliser la commande lorsque je n'ai plus de feedback à donner afin de recevoir le master final de mon track](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-12-:-En-tant-que-client-j'aimerais-pouvoir-finaliser-la-commande-lorsque-je-n'ai-plus-de-feedback-%C3%A0-donner-afin-de-recevoir-le-master-final-de-mon-track)
 
