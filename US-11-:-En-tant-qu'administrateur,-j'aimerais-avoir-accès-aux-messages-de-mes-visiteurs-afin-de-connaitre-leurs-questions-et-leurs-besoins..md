@@ -29,7 +29,7 @@ Le visiteur doit avoir accès à un interface qui lui permet d'envoyer un messag
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+
 
 # Dépendances techniques
    - la capacité du backend d'aller chercher et de mettre à jour les informations de la base de données.
