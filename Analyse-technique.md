@@ -76,22 +76,50 @@ Le back end écoute sur un certains port. Si une requête est réceptionner, on 
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# (OLD) Base de données : MongoDB
+# Base de données
 
-Nous avons choisi de partir sur une base de données nosql notamment dû à nos choix technologiques et aux contraintes du client. En effet, les bases de données nosql permettent plus facilement de manipuler des données non conventionnelles tel que des pistes audio, ce que l'on doit implémenter dans le cadre des demandes du client. De plus les base de données nosql possèdent l'avantage d'avoir une structure de données plus facilement modifiable.
+## POSTGRESQL
 
-Donc nous avons choisi MongoDB. L'un des choix les plus populaire dans les nombreux choix de base de données nosql. MongoDB possède l'avantage d'être très facilement pris en main par des non initiés et surtout il dispose d'une excellente comptabilité avec les technologies backend que nous utilisons. Node.js et Express.js fonctionnent parfaitement avec MongoDB, c'est pourquoi beaucoup de spécialiste la recommande lors d'une utilisation avec Node.js.
-Cette bonne comptabilité entre Node.js et MongoDB est notamment due au fait que MongoDB stock ses données sous format JSON, format natif de javascript qui est le langage avec lequel MongoDB est construit.
+**PLACEHOLDER**
 
-Les bases de données nosql ont aussi des défauts mais cela n'impacte pas notre site car:
-* Les relations sont moins solides, mais comme nous aurons peu de dépendance, ce problème est minimal.
-* La documentation sql est plus large et mieux référencée, ce qui permet de facilement trouver des solutions à des potentiels problèmes. Mais dans le cas de MongoDB, sa facilité d'implémentation et sa bonne synchronisation avec Node.js compense ce problème.
+## ORM — Object-relational Mapping - Prisma
 
-2. Diagrammes
+Nous avons décidé d’utiliser un ORM (object-relational mapping) et ici Prisma en particulier. En informatique cela permet de convertir des données entre différent type de système incompatible à la base en utilisant un langage de programmation de type objet. Cela permet en quelques sortes de travailler avec une base de données virtuelle.
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+### Les avantages d’utiliser un ORM
 
+* Les ORMs écrivent des requêtes SQL correctes et optimisées réduisant la complexité pour le développeur
+* Cela permet de maintenir le code beaucoup plus facilement et de manipuler les données avec aisance
+* Elle apporte une protection contre les injections SQL
+* Les ORMs apportent également une abstraction de la base de données
+
+## Les différents ORM qui existent
+
+**Knex**
+
+Un ORM flexible, simple et portable
+
+**Sequelize**
+
+Sequelize qui est un ‘promise-based’ ORM. Les gros avantages sont le support des transactions et les relations
+
+**TypeORM**
+
+Le but de cette ORM est de toujours utiliser les dernières fonctionnalités et rajoute des aides pour mettre en place des applications de n’importe quel taille.
+
+**Prisma**
+
+Prisma est un ORM qui est un peu différent des autres ORM car il évite les problèmes récurrents présents dans les autres.
+
+Les ORMs sont généralement orientés objet ce qui permet de convertir les données et tables dans son langage de programmation choisi. Le soucies c’est qu’il y a parfois des problèmes de cohérence.
+
+Prisma défini un schéma avec différents modèles qui est l’unique source pour les tables de la base de données ainsi que pour le langage de programmation utilisé. 
+
+Prisma communique ensuite avec ce qu’on appelle Prisma Client qui ne renverra que des objets JSON ce qui garanti des données cohérentes.
+
+## Diagrammes
+
+![schema_db_projet_dev3](https://github.com/Martin-Hayot/Projet-Dev-3/assets/94972132/1dd04fae-8da0-4497-8c26-b59a967da430)
 
 # Frontend 
 
