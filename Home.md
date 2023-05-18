@@ -40,7 +40,7 @@ Des notifications par mail seront envoyé pour notifier de chaque étape d'une c
 * Gestion du temps : Clockify
 * Planning : Trello
 * DB : Postgres SQL / Prisma
-* Design : Tailwind css / Figma
+* Design : Tailwind css / Figma / Vuetify 3
 
 ## Site du projet
 
