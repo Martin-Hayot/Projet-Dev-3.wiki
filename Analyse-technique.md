@@ -80,7 +80,18 @@ Le back end écoute sur un certains port. Si une requête est réceptionner, on 
 
 ## POSTGRESQL
 
-**PLACEHOLDER**
+Nous avons choisi d'utiliser une base de donnée relationnelle et avons du choisir entre MySql ou Postgresql.
+
+Nous avons préféré utiliser Postgresql pour plusieurs raisons.
+
+### Comparatif
+
+* MySql est très bon quand il s'agit de faire des demandes de lecture plutôt conséquente. Postgresql est plus efficace au niveau de l'écriture des données et ici cela nous intéresse plus dans le cadre du projet.
+* Postgresql accepte un plus grand nombre de types de données que MySql nous donnant ainsi plus de libertés et de compatibilités dans les données que nous voulons stocker.
+* En MySql toutes les tables doivent être en relation d'une manière ou d'une autre entre elles. En Postgresql, non seulement les tables ne sont pas obligatoirement être liées, mais on peut aussi stocker des objets et des classes.
+
+En résumé Postgresql nous permet d'avoir des libertés et des facilités dans les types de données que l'on stocke ainsi que d'être plus ouvert que MySql. Par contre la marge d'erreur est du coup plus grande car Postgresql est plus permissife que MySql.
+
 
 ## ORM — Object-relational Mapping - Prisma
 
