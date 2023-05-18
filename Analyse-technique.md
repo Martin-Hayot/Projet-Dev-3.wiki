@@ -56,7 +56,6 @@ Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage qu'aucu
 
 2. Organisation du code
 
-![structure-dossier-projet](https://user-images.githubusercontent.com/116266177/225554629-e79aa26e-78f4-4c3b-80a6-0cf048f5d9a3.png)
 - Le dossier serveur contient tous les fichiers nécessaire pour faire tourner le backend.
   - Le dossier routes contient les différents endpoint de l'app
   - Le dossier controllers contient toutes les fonctions à effectuer lors de la requête associé.  
@@ -118,9 +117,10 @@ Vue est le framework considéré le plus simple à apprendre. Il permet de facil
 - Communauté grandissante
 Vue est un framework qui grandis très vite et commence à prendre de plus en plus de place dans le monde du développement web.Il est un des framework les plus aimé et possède une communauté très active, ce qui augmente les chances de trouver de l'aide sur internet et des trouver des librairies compatibles.
 
-### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
-Nous allons utiliser tailwind css pour faire rapidement le style des pages. 
-Nous faisons ceci car le client ne nous a toujours pas donné de directives précise ce qui oblige à être très flexible sur le style des pages.
+### 2. Justification du choix pour la mise en oeuvre du CSS.
+Nous allons utiliser tailwind css pour faire le style des pages. 
+Nous faisons ceci car le client ne nous a toujours pas donné de directives précise ce qui oblige à être très flexible sur le style des pages et tailwind permet de faire le style des pages plus rapidement que les autres frameworks.
+Nous utilisons aussi Vuetify 3 qui est une Components Based Library faite pour Vue 3. Martin à cependant réussi malgré quelques problèmes à intégrer Tailwind css et vuetify 3 ensemble. Le problème était que les deux frameworks utilisaient des classes qui ont le même nom et donc il y avait des conflits. Ces problèmes ont pu être résolu en ajoutant un prefix "tw" devant les classes tailwind.
 
 
 ### 4. Apparence
