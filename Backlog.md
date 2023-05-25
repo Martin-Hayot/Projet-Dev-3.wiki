@@ -12,6 +12,7 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
+
 [US 1 : En tant que client, j'aimerais avoir un menu principal sur la page d'accueil afin d'avoir une présentation générale du site ainsi que me déplacer plus facilement dessus.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-1-:-En-tant-que-client,-j'aimerais-avoir-un-menu-principal-sur-la-page-d'accueil-afin-d'avoir-une-pr%C3%A9sentation-g%C3%A9n%C3%A9rale-du-site-ainsi-que-me-d%C3%A9placer-plus-facilement-dessus.)
 
 [US 10 : En tant que client, j'aimerais avoir accès à une preview du master afin de donner mon feedback et demander une modification si besoin.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-10-:-En-tant-que-client,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-preview-du-master-afin-de-donner-mon-feedback-et-demander-une-modification-si-besoin.)
@@ -62,3 +63,4 @@
 
 
 [US 9 : En tant qu'administrateur, j'aimerais pouvoir déposer le master dans l'espace lié à la commande afin qu'une preview soit envoyé au client.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-9-:-En-tant-qu'administrateur,-j'aimerais-pouvoir-déposer-le-master-dans-l'espace-lié-à-la-commande-afin-qu'une-preview-soit-envoyé-au-client.)
+
