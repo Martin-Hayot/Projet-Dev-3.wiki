@@ -58,3 +58,7 @@
 
 [US 7 : En tant que client, j'aimerais avoir accès à un historique de mes commandes afin de visualiser celles en cours, celles terminées et récupérer le mastering](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-7-:-En-tant-que-client,-j'aimerais-avoir-accès-à-un-historique-des-mes-commandes-afin-de-visualiser-celle-en-cours,-celle-terminé-et-récupérer-le-mastering.) 
 
+[US 8 : En tant qu'administrateur, j'aimerais avoir accès aux commandes de mes clients afin de pouvoir les traités.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-8-:-En-tant-qu'administrateur,-j'aimerais-avoir-accès-aux-commandes-de-mes-clients-afin-de-pouvoir-les-traités.)
+
+
+[US 9 : En tant qu'administrateur, j'aimerais pouvoir déposer le master dans l'espace lié à la commande afin qu'une preview soit envoyé au client.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-9-:-En-tant-qu'administrateur,-j'aimerais-pouvoir-déposer-le-master-dans-l'espace-lié-à-la-commande-afin-qu'une-preview-soit-envoyé-au-client.)
