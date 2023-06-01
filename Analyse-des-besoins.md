@@ -75,8 +75,8 @@ Organisation d'une réunion google meet toute les deux semaines. Si nous avons d
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 | 21/02/23             |   Présentation du projet par le client et FAQ       | -------------|
-|              |                       |                    |
-|              |                       |                    |
+|   02/03/23           |   Séance question réponse et définition des fonctionnalités et besoin client complet    |   ----------   |
+|   20/04/23        |                       |                    |
 
 
 
