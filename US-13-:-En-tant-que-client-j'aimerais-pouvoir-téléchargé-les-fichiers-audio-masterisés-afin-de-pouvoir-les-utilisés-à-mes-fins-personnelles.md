@@ -37,7 +37,8 @@ Dans l'espace dédié à cette commande dans son espace client
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![Capture d’écran 2023-06-03 175217](https://github.com/Martin-Hayot/Projet-Dev-3/assets/116923453/e92460f3-e794-4b18-b175-7bb33fb0e73d)
+
 
 # Dépendances techniques
 
@@ -49,21 +50,21 @@ Dans l'espace dédié à cette commande dans son espace client
 
 ## Utilisation de l'API
 
-A définir
+utilisation de l'endpoint /api/user/orders/download
 
 ## Librairies
 
-A définir
+utilisation de multer
 
 ## Impact sur la DB
 
-Impact sur la table des commandes dans la DB
+aucun
 
 # Découpage en tâches
 
 - Récupération des fichiers déposés par l'admin
 - Compression des fichiers pour un envoi moins lourd
-- Lien qui permet de télécharger les fichiers récupérés
+- Bouton qui permet de télécharger les fichiers récupérés
 
 2 à 3 heures d'apprentissage
 
