@@ -50,7 +50,7 @@ Cette fonctionnalité se trouve dans l'onglet client là où les produits tempor
 
 ## Utilisation de l'API
 
-- l'endpoint api/user/download
+- l'endpoint api/user/orders/download
 
 ## Librairies
 
