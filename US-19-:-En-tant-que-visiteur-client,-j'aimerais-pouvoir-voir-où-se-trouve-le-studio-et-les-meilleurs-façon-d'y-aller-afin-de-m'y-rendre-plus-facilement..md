@@ -3,7 +3,7 @@ Dans l'onglet contact, on peut voir une carte pointant l'accès au studio grâce
 
 # Description, intérêt et objectif
 
-dans le footer, grâce à l'api de Google maps, une petite carte sera affichée dans le footer avec l'emplacement exacte du studio d'Electric city.
+grâce à l'api de Google maps, une petite carte sera affichée dans la page contact avec l'emplacement exacte du studio d'Electric city.
 
 # Critères d'acceptation
 
@@ -13,7 +13,7 @@ Mise en forme simple et efficace d'une page web contenant:
 
 ## Validations fonctionnelles spécifiques à la US
 
-Lorsqu'un utilisateur déroule vers le bas vers le footer, il voit la carte Google maps avec l'adresse du studio d'Electric city.
+Lorsqu'un utilisateur va sur la page contact, il voit la carte Google maps avec l'adresse du studio d'Electric city.
 
 ## Validations génériques
 
@@ -42,7 +42,7 @@ La carte Google maps est accessible depuis le footer de la page principale.
 
 ## Prérequis
 
-Il faut que le corps de la page principal ait été fait et que le footer y soit ajouté.  
+Il faut que le corps de la page principal ait été fait ainsi que la page contact et le lien qui les lie  
 
 ## Utilisation de l'API
 
@@ -58,7 +58,8 @@ Aucun
 
 # Découpage en tâches
 
-- Mise en place du footer de la page principale.
-- Mise en places du lien vers l'API Google.
+- Mise en place de la page principale.
+- Mise en place de la page Contact
+- Mise en places de l'endpoint vers l'API Google.
 
 30 minutes
