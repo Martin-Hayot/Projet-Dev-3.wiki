@@ -39,13 +39,14 @@ Pour y accéder, il faut être connecté. On y accède depuis l'espace client, d
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![Capture d’écran 2023-06-03 183151](https://github.com/Martin-Hayot/Projet-Dev-3/assets/116923453/a3b0136a-c483-4bdf-a69a-515f1495c08c)
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-rien
+- espace utilisateur
 
 ## Utilisation de l'API
 
@@ -61,9 +62,13 @@ Utilisation de la db en lecture et en écriture de la table Agenda qui contient 
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+1. créer la page appointment dans l'espace user
+2. créer le calendrier en frontend dans la page appointment
+3. créer la route backend qui envoie les dates déjà prises au frontend
+4. permettre au client de choisir sa date grâce au frontend
+5. envoyer les données du rdv au backend.
+
 
 + Estimation du temps de réalisation
 
+10h
