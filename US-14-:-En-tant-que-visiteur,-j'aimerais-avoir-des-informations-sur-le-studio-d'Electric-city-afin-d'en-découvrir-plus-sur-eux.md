@@ -41,6 +41,7 @@ Cette page est accessible à tout utilisateur sur le site web. Elle est accessib
 <img width="481" alt="Capture d’écran 2023-03-08 à 16 33 23" src="https://user-images.githubusercontent.com/94972132/223756904-56a304f0-7087-4a10-b17b-2251e4094b2d.png">
 
 # Dépendances techniques
+lien de navigation de la page Home vers la page About
 
 ## Prérequis
 
@@ -48,15 +49,15 @@ Cette page est accessible à tout utilisateur sur le site web. Elle est accessib
 
 ## Utilisation de l'API
 
-A définir
+non
 
 ## Librairies
 
-A définir
+aucune
 
 ## Impact sur la DB
 
-A définir
+aucun
 
 # Découpage en tâches
 
