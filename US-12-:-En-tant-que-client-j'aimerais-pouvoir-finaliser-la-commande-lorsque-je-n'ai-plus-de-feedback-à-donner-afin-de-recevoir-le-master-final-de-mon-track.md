@@ -7,8 +7,6 @@ L'intérêt est juste de permettre au client de mettre une ultime validation pou
 # Critères d'acceptation
 
 * Un bouton de validation dans l'onglet des preview
-* La capacité de pouvoir télécharger sa piste audio
-* l'unicité de l'accès au téléchargement de la piste audio
 
 ## Validations fonctionnelles spécifiques à la US
 
@@ -50,11 +48,11 @@ Cette fonctionnalité se trouve dans l'onglet client là où les produits tempor
 
 ## Utilisation de l'API
 
-- l'endpoint api/user/orders/download
+- l'endpoint api/user/orders/
 
 ## Librairies
 
-multer pour le téléchargement
+aucune
 
 ## Impact sur la DB
 
@@ -63,7 +61,6 @@ le status de la commande passe de en cours à livrée
 # Découpage en tâches
 
 - Mise en place de la route backend qui permet de valider une commande
-- Mise en place de la route backend qui permet de télécharger la piste audio
 - Mise en forme du bouton de validation
 
 1h d'apprentissage
