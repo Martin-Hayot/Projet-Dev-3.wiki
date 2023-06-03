@@ -39,6 +39,7 @@ Cette US est accessible dans l'onglet à propos du site web.
 <img width="443" alt="Capture d’écran 2023-03-08 à 20 08 12" src="https://user-images.githubusercontent.com/94972132/223814267-62dcaf83-d14f-47d2-af18-e62ecb754ed5.png">
 
 # Dépendances techniques
+existance d'un lien de navigation entre la page Home et la page About 
 
 ## Prérequis
 
@@ -46,15 +47,15 @@ Cette US est accessible dans l'onglet à propos du site web.
 
 ## Utilisation de l'API
 
-A définir
+non
 
 ## Librairies
 
-A définir
+aucune
 
 ## Impact sur la DB
 
-* A priori aucun impact
+aucun
 
 # Découpage en tâches
 
