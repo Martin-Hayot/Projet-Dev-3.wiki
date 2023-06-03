@@ -1,22 +1,21 @@
 
-Les prix seront affichés et détaillés dans une page dédiée a cet effet.
+Les prix sont affichés au moment de passer commande. Il existe trois type de mastering que le client peut choisir qui ont chacun un prix différent.
 
 
 # Description, intérêt et objectif
 
-Une page page qui permet de voir les différents services que propose Electric city et le prix de chaque service. L'utilisateur pour liquer sur le service pour passer commande si il a déjà créer un compte client
+Les prix seront visibles dans l'espace user où le client peut passer commande. Un formulaire s'affiche et le client choisit le type de mastering qu'il veut ainsi que d'autres informations relatives à la commande
 
 
 # Critères d'acceptation
 
 Mise en forme simple et efficace d'une page web contenant:
- 1. Chaque service avec une description du service et le prix affilié.
+ 1. Chaque service et le prix affilié.
  2. La possibilité de cliquer dessus.
- 3. Une redirection vers la page de création de compte si l'utilisateur n'a pas de compte client.
 
 ## Validations fonctionnelles spécifiques à la US
 
-Lorsque l'utilisateur clique sur l'onglet Client depuis la page d'accueil, une liste de services est proposée et l'utilisateur n'a qu'a choisir le service qu'il souhaite.
+Lorsque le client passe commande. Il peut choisir le service qu'il désir et celui-ci sera enregistré pour l'administrateur
 
 ## Validations génériques
 
@@ -36,19 +35,21 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-La page est accessible depuis la page principale en cliquant sur l'onglet Client
+Les prix sont visibles dans le formulaire de commande dans l'espace client.
 
 ## Maquettes
-<img width="310" alt="image" src="https://user-images.githubusercontent.com/116923453/223953674-2750e82d-7021-4e1d-b679-3b48ec60b9a8.png">
+![Capture d’écran 2023-06-03 181656](https://github.com/Martin-Hayot/Projet-Dev-3/assets/116923453/bebaa9ad-8bb4-4fd1-8985-62b6b49e1591)
+
+
 # Dépendances techniques
 
 ## Prérequis
 
-Il faut que la route menant à la page Client soit déjà mise en place et que la page d'accueil avec le menu principal soit déjà faite ainsi que la page de création de compte. Il faut aussi des routes qui mènent vers la DB où sont stockées les informations sur les différents services.  
+L'espace client doit avoir été implémenté, la formulaire pour passer commande doit avoir été implémenté
 
 ## Utilisation de l'API
 
-Aucune
+api/user/orders/order
 
 ## Librairies
 
@@ -56,12 +57,10 @@ Aucune
 
 ## Impact sur la DB
 
-La DB sera mise à jour en cas de commande
+Aucun
 
 # Découpage en tâches
 
-- Mise en place d'une route backend qui mène de la page principale à la page Client
-- Mise en places de routes backend vers la DB en cas d'achat.
-- Mise en place d'une route vers la page de création de compte client si l'utilisateur n'en a pas.
+création d'un bouton radio pour choisir les prix avec les prix affichés et le service qui leur est affilié
 
-4 à 5 heures
+1 heure
