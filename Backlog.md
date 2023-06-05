@@ -15,6 +15,8 @@
 
 [US 1 : En tant que client, j'aimerais avoir un menu principal sur la page d'accueil afin d'avoir une présentation générale du site ainsi que me déplacer plus facilement dessus.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-1-:-En-tant-que-client,-j'aimerais-avoir-un-menu-principal-sur-la-page-d'accueil-afin-d'avoir-une-pr%C3%A9sentation-g%C3%A9n%C3%A9rale-du-site-ainsi-que-me-d%C3%A9placer-plus-facilement-dessus.)
 
+[US 2 : En tant que client, j'aimerais avoir un espace accessible que par moi afin d'y retrouver toutes mes informations personnel ainsi que tout ce qui concerne mes commandes.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-2-:-En-tant-que-client,-j'aimerais-avoir-un-espace-accessible-que-par-moi-afin-d'y-retrouver-toutes-mes-informations-personnel-ainsi-que-tout-ce-qui-concerne-mes-commandes.)
+
 [US 10 : En tant que client, j'aimerais avoir accès à une preview du master afin de donner mon feedback et demander une modification si besoin.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-10-:-En-tant-que-client,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-preview-du-master-afin-de-donner-mon-feedback-et-demander-une-modification-si-besoin.)
 
 [US 11 : En tant qu'administrateur, j'aimerais avoir accès aux messages de mes visiteurs afin de connaitre leurs questions et leurs besoins.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.)
@@ -35,7 +37,7 @@
 
 [US 19 : En tant que visiteur client, j'aimerais pouvoir voir où se trouve le studio et les meilleurs façon d'y aller afin de m'y rendre plus facilement.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-19-:-En-tant-que-visiteur-client,-j'aimerais-pouvoir-voir-o%C3%B9-se-trouve-le-studio-et-les-meilleurs-fa%C3%A7on-d'y-aller-afin-de-m'y-rendre-plus-facilement.)
 
-[US 2 : En tant que client, j'aimerais avoir un espace accessible que par moi afin d'y retrouver toutes mes informations personnel ainsi que tout ce qui concerne mes commandes.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-2-:-En-tant-que-client,-j'aimerais-avoir-un-espace-accessible-que-par-moi-afin-d'y-retrouver-toutes-mes-informations-personnel-ainsi-que-tout-ce-qui-concerne-mes-commandes.)
+
 
 [US 20 : En tant que client, j'aimerais pouvoir prendre rendez vous avec Electric city afin de participer et donner mon feedback directement.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-directement.)
 
