@@ -2,12 +2,12 @@
 
 ## Membres du groupe
 
-Nom | Pseudo Github | US décrite | US implémentée 
---- | ------------- | ---------- | -------------- 
-Martin Hayot | Martin-Hayot | [Lien US](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-en-personne.) | [Lien US] 
-Gaetan Leplae | Gaetan2002 | [Lien US] | [Lien US] 
-Basil Huwart | bahuwart | [Lien US](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.) | [Lien US] 
-Antoine Geonet | he202020 | [Lien US] | [Lien US] 
+Nom | Pseudo Github | US décrite 
+--- | ------------- | ---------- 
+Martin Hayot | Martin-Hayot | [Lien US](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-en-personne.) 
+Gaetan Leplae | Gaetan2002 | [Lien US] 
+Basil Huwart | bahuwart | [Lien US](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.) 
+Antoine Geonet | he202020 | [Lien US] 
 
 
 ## Description du projet
