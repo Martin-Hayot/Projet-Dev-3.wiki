@@ -76,7 +76,9 @@ Organisation d'une réunion google meet toute les deux semaines. Si nous avons d
 |--------------|-----------------------|--------------------|
 | 21/02/23             |   Présentation du projet par le client et FAQ       | -------------|
 |   02/03/23           |   Séance question réponse et définition des fonctionnalités et besoin client complet    |   ----------   |
-|   20/04/23        |                       |                    |
+|   20/04/23        |   présentation de l'avancement du projet      |   ils n'avaient pas encore décidé sur les couleurs et sur le design donc il nous ont dis ok pour ce qu'on avait fait  |
+
+Après cela les contact n'ont pas été programmé suite au décès de la mère du client et son manque de temps. Martin (étant son beau fils ) à tout de même garder contact avec pour lui expliquer l'avancé du projet et le lui montrer mais son implication à donc été réduite.
 
 
 
