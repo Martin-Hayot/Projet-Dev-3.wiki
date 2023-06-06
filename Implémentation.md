@@ -1,6 +1,6 @@
 # Qualité du code
 
-Nous avons utilisé VSCode comme éditeur de code. Nous avons chacun utilisé des outils de linting différents mais nous avons décidés de règles de codage similaires. Nous avons tous coder en CamelCase pour ce projet.
+Nous avons utilisé VSCode comme éditeur de code. Nous avons chacun utilisé des outils de linting différents mais nous avons décidés de règles de codage similaires. Nous avons tous codé en CamelCase pour ce projet.
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
