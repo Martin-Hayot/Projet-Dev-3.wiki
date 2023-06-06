@@ -13,8 +13,9 @@ L'intérêt ici est que le mail s'envoie après que la commande du client soit e
 ## Validations fonctionnelles spécifiques à la US
 
 * Lorsque le client valide sa commande sur le site : 
-   - Si tout va bien, il reçoit son mail dans les 5 minutes suivant l'enregistrement de la commande
-   - Si il ne reçoit pas de mail, cela veut dire qu'il y a eu un problème dans l'enregistrement de la commande il doit réessayer
+   - Un pop-up d'affiche confirmant qu'un mail a été envoyé
+       - Si tout va bien, il reçoit son mail dans les 5 minutes suivant l'enregistrement de la commande
+       - Si il ne reçoit pas de mail, cela veut dire qu'il y a eu un problème dans l'enregistrement de la commande il doit réessayer
 
 ## Validations génériques
 
