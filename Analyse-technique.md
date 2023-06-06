@@ -128,7 +128,9 @@ Prisma communique ensuite avec ce qu’on appelle Prisma Client qui ne renverra 
 
 ## Diagrammes
 
-![schema_db_projet_dev3](https://github.com/Martin-Hayot/Projet-Dev-3/assets/94972132/1dd04fae-8da0-4497-8c26-b59a967da430)
+![schema_db_projet_dev3 drawio](https://github.com/Martin-Hayot/Projet-Dev-3/assets/94972132/312660fb-22d2-4153-9c6a-e84a6e1a2b9c)
+
+Quand il y un '?' a coté du type de donnée, cela veut dire que c'est optionnel
 
 # Frontend 
 
