@@ -76,7 +76,7 @@ Organisation d'une réunion google meet toutes les deux semaines. Nous pouvons p
 
 Après cela les contact n'ont pas été programmé suite au décès de la mère du client et son manque de temps. Martin (étant son beau fils) à tout de même garder contact avec pour lui expliquer l'avancé du projet et le lui montrer mais son implication à donc été réduite.
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/Backlog)
 
 # Conception de l'UI
 
