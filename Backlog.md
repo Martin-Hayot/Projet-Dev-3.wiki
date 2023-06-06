@@ -4,7 +4,7 @@
 
 * Client : Personne qui détiens un compte. Il a accès à son espace client où il peut passer des commandes.
 
-* Visiteur : Personne qui arrive sur le site et qui n'est pas enregistré. Il a accès au site vitrine, il peut contacter Electric city et peut se créer un compte.
+* Visiteur : Personne qui arrive sur le site et qui n'est pas enregistré. Il a accès au site vitrine, il peut contacter Electric city et se créer un compte.
 
 # User Stories
 
