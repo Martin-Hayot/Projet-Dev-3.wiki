@@ -5,7 +5,7 @@
    - [Organisation du groupe](https://github.com/Martin-Hayot/Projet-Dev-3/wiki#organisation-du-groupe)
    - [Outils utilisés](https://github.com/Martin-Hayot/Projet-Dev-3/wiki#outils-utilis%C3%A9s)
 2. [Analyse des besoins](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/Analyse-des-besoins)
-   - [Description](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#description-générale-du-projet)
+   - [Description](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/Analyse-des-besoins#description-générale-du-projet)
    - [Contacts client](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#contacts-avec-le-client)
    - [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
    - [Conception UI](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins#conception-de-lui)
