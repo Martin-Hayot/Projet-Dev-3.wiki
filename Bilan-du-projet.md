@@ -24,8 +24,8 @@
 | Type de tâche | Basil Huwart | Etudiant 2 | ...| 
 |---------------|------------|------------|----|
 | Apprentissage |      10h   | 35 h       |    |
-| Rédaction US  |      10h   | 10 h       |    |
-| Implem US     |      15h   | 20 h       |    |
+| Rédaction US  |      5h    | 10 h       |    |
+| Implem US     |      20h   | 20 h       |    |
 | Tâche techn.  |      10h   | 30 h       |    |
 | Wiki          |      10h   | 5h         |    |
 | Réunion       |      10h   |            |    |
