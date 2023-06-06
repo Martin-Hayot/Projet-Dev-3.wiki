@@ -64,3 +64,170 @@ utilisation de la DB en écriture et en lecture sur la table Messages
 
 + Estimation du temps de réalisation
 10 h
+
+# Testing
+## code des tests unitaire 
+### code du test de la route messages 
+Ce test est relatif à l'US 18 mais pour des raisons de cohérence je l'ai inclut ici. L'US 11 et 18 étant fortement liées.
+
+```javascript
+const request = require('supertest');
+const express = require('express');
+const router = require('../routes/messages');
+const db = require('../utils/db.server.ts');
+
+jest.mock('../utils/db.server.ts', () => ({
+    messages: {
+      create: jest.fn(() => Promise.resolve({ id: 1, email: 'test@email.com', message: 'Ceci est un message de test' })),
+    },
+}));
+  
+
+const app = express();
+app.use(express.json());
+app.use('/', router);
+
+describe('POST /', () => {
+  it('devrait répondre avec du json contenant le nouveau message', async () => {
+    const email = 'test@email.com';
+    const message = 'Ceci est un message de test';
+
+    const response = await request(app)
+      .post('/')
+      .send({ email, message });
+
+    expect(response.statusCode).toBe(200);
+    expect(response.body).toEqual({ id: 1, email: 'test@email.com', message: 'Ceci est un message de test' });
+
+
+    expect(db.messages.create).toHaveBeenCalledWith({
+      data: {
+        email: email,
+        message: message,
+        date: expect.any(String),
+      },
+    });
+  });
+
+  it('devrait répondre avec le statut 500 si quelque chose ne va pas', async () => {
+    db.messages.create.mockImplementationOnce(() => {
+      throw new Error('Something went wrong');
+    });
+
+    const email = 'test@email.com';
+    const message = 'Something went wrong';
+
+    const response = await request(app)
+      .post('/')
+      .send({ email, message });
+
+    expect(response.statusCode).toBe(500);
+    expect(response.body).toEqual({
+      message: 'Something went wrong',
+    });
+  });
+});
+```
+
+### code du test la route adminMessages
+
+```javascript
+
+const request = require('supertest');
+const express = require('express');
+const router = require('../routes/adminMessages');
+
+jest.mock('../utils/db.server.ts', () => {
+    const mockFindMany = jest.fn();
+    return {
+        messages: {
+            findMany: mockFindMany,
+        },
+    };
+});
+
+const db = require("../utils/db.server.ts");
+
+const app = express()
+app.use(express.json())
+app.use('/', router)
+
+describe('GET /', () => {
+    it('retourne 200 + array de messages si tout va bien', async () => {
+        const mockMessages = [{id: '1', message: 'Test 1'}, {id: '2', message: 'Test 2'}];
+        db.messages.findMany.mockResolvedValue(mockMessages);
+
+        const res = await request(app).get('/')
+        expect(res.statusCode).toEqual(200)
+        expect(res.body).toEqual(mockMessages)
+    })
+
+    it('retourne 500 si erreur du server', async () => {
+        db.messages.findMany.mockRejectedValue(new Error('Something went wrong'))
+
+        const res = await request(app).get('/')
+        expect(res.statusCode).toEqual(500)
+        expect(res.body).toHaveProperty('message', 'Something went wrong')
+    })
+})
+
+```
+
+### code du test de la route deleteMessages
+
+L'option de supprimer des messages n'est pas en quoi consiste l'US 11 mais est sa suite logique. Voyez cela comme un bonus.
+
+```javascript
+
+const request = require('supertest');
+const express = require('express');
+const router = require('../routes/deleteMessages');
+
+jest.mock('../utils/db.server.ts', () => {
+    const mockDelete = jest.fn();
+    return {
+        Messages: {
+            delete: mockDelete,
+        },
+    };
+});
+
+const db = require("../utils/db.server.ts");
+
+const app = express()
+app.use(express.json())
+app.use('/', router)
+
+describe('PUT /', () => {
+    it("retourne 400 si l'id est pas la", async () => {
+        const res = await request(app).put('/').send({})
+        expect(res.statusCode).toEqual(400)
+        expect(res.body).toHaveProperty('error', "il manque l'id")
+    })
+
+    it("doit retournée 400 si aucun message trouvé avec l'id", async () => {
+        db.Messages.delete.mockResolvedValue(0)
+
+        const res = await request(app).put('/').send({id: '123'})
+        expect(res.statusCode).toEqual(400)
+        expect(res.body).toHaveProperty('error', 'aucun message avec cette id')
+    })
+
+    it('retourne 200 si message bien supprimé', async () => {
+        db.Messages.delete.mockResolvedValue(1)
+
+        const res = await request(app).put('/').send({id: '123'})
+        expect(res.statusCode).toEqual(200)
+        expect(res.body).toHaveProperty('ok', 'nickel')
+    })
+
+    it('retourne 500 si erreur du serveur', async () => {
+        db.Messages.delete.mockRejectedValue(new Error('erreur 500')) 
+
+        const res = await request(app).put('/').send({id: '123'})
+        expect(res.statusCode).toEqual(500)
+        expect(res.body).toHaveProperty('message', 'erreur 500')
+    })
+})
+
+```
