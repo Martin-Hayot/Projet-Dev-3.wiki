@@ -41,20 +41,22 @@ Nous avons utilisé VSCode comme éditeur de code. Nous avons chacun utilisé de
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+Changements de technologies du au choix du client. Celui-ci étant à cheval sur le SEO. Il voulait un site avec un bon référencement naturelle.
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+Problème de comptabilité de vue3 avec d'autres technologie du à la nouveauté de cette technologie
 
 # Bilan des implémentations individuelles d'US
-
-## Bilan [nom étud. 1]
-
-[Lien vers la description de l'US implémentée]
-
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+## Bilan Basil Huwart
+https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.
 
-## Bilan [nom étud. 2]
+## Bilan Gaëtan Leplae
+https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.
 
-... 
+## Bilan Martin Hayot
+https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-en-personne.
+
+## Bilan Antoine Geonet
+https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-16-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e.
