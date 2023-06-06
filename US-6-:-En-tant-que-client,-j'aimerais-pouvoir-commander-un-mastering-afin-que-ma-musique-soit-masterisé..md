@@ -1,9 +1,9 @@
 
 
 # Description, intérêt et objectif
-  -Dans l'espace client il y a la un espace spécial juste pour l'historique des commandes dans lequel se trouve également en haut a droite un bouton pour 
-  commander. Une fois qu' on appuie sur le bouton cela nous ouvre une autre page spéciale pour commander.
-  -Cela a pour but de permettre aux client de commander des sons masterisé et donc vendre les services d'Electric city.
+  - Dans l'espace client il y a la un espace spécial juste pour l'historique des commandes dans lequel se trouve également en haut a droite un bouton 
+    pour commander. Une fois qu' on appuie sur le bouton cela nous ouvre une autre page spéciale pour commander.
+  - Cela a pour but de permettre aux client de commander des sons masterisé et donc vendre les services d'Electric city.
   
 
 
