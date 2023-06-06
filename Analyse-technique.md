@@ -58,20 +58,15 @@ Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage qu'aucu
 
 2. Organisation du code
 
-- Le dossier server contient tous les fichiers nécessaire pour faire tourner le backend.
+- Le dossier server contient tous les fichiers nécessaire pour faire tourner le backend
   - Le dossier routes contient les différents endpoint de l'app
   - Le dossier prisma contient les modèles de la base de données
-  - Le dossier controllers contient toutes les fonctions à effectuer lors de la requête associé.  
-- Le dossier client contient toutes ressources nécessaires pour faire fonctionner le frontend.
+  - Le dossier middelware les fonctions pour vérifier les droits de l'utilisateur et l'identifier
+- Le dossier client contient toutes ressources nécessaires pour faire fonctionner le frontend
 
-3. Diagramme de classes UML
+3. Fonctionnement
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
-
-4. Fonctionnement
-
-Le back end écoute sur un certains port. Si une requête est réceptionner, on parcours le fichier "server.js" à la recherche de l'endpoint. Si rien n'est trouvé, une erreur est renvoyée. Dans le cas contraire, le back end va ensuite remonté vers le fichier de traitement de l'endpoint (stocké dans le dossier "routes"). Une fois cela fait, le traitement sera exécuter (demande de datas de la DB, changement d'états …) puis une réponse sera renvoyée sous format Json.
+Le backend écoute sur un certain port. Si une requête est réceptionnée, on parcourt le fichier "server.js" à la recherche de l'endpoint. Si rien n'est trouvé, une erreur est renvoyée. Dans le cas contraire, le back end va ensuite remonter vers le fichier de traitement de l'endpoint (stocké dans le dossier "routes"). Une fois cela fait, le traitement sera exécuté (demande de datas de la DB, changement d'états …) puis une réponse sera renvoyée sous format Json.
 
 # API
 
