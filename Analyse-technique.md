@@ -72,6 +72,15 @@ Le backend écoute sur un certain port. Si une requête est réceptionnée, on p
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
+Toutes les routes du serveur backend commence par '/api'.
+Il y a 6 types de requêtes différentes: 
+* auth => pour l'authentification
+* orders => pour les commandes
+* agenda => pour les rendez-vous
+* profile => pour les informations liées au profil
+* message => pour les messages de contact
+* mail => pour la confirmation de commande par mail
+
 [Lien vers la liste des endpoints documentés](https://app.swaggerhub.com/apis-docs/MINILEPIN_1/electric-city/1.0)
 
 # Base de données
