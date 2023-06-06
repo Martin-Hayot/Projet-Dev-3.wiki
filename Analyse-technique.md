@@ -72,7 +72,7 @@ Le backend écoute sur un certain port. Si une requête est réceptionnée, on p
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints documentés](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/Documentation-de-l'API)
 
 # Base de données
 
@@ -134,7 +134,7 @@ Prisma communique ensuite avec ce qu’on appelle Prisma Client qui ne renverra 
 
 ### 1. (New) Justification du choix du framework JS
 
-Nous allons utiliser Nuxt 3 pour notre framework frontend. Nous sommes au départ parti sur du vue mais nous nous sommes rendu compte qu'une SPA pour le SEO était très mauvais. Nous devions donc partir sur un framework avec un système de rendu qui puisse bien marcher pour le SEO. C'est dans cet optique que nous sommes parti sur Nuxt 3 car ils proposent un système de rendu qui s'appellent Universal Rendering. Cela permet d'avoir le même UX qu'une SPA tout en étant tout à fait optimiser pour le SEO, et aussi en étant léger et rapide. Cela nous a demandé de changer de framework ce qui étaient une grosse perte de temps car il fallait apprendre cet techno en plus. Cependant, le gain de temps et la structure que propose Nuxt nous fera gagner du temps plus tard dans le projet.
+Nous allons utiliser Nuxt 3 pour notre framework frontend. Nous sommes au départ parti sur du vue mais nous nous sommes rendu compte qu'une SPA pour le SEO était très mauvais. Nous devions donc partir sur un framework avec un système de rendu qui puisse bien marcher pour le SEO. C'est dans cette optique que nous sommes parti sur Nuxt 3 car il propose un système de rendu qui s'appelle Universal Rendering. Cela permet d'avoir le même UX qu'une SPA tout en étant tout à fait optimisé pour le SEO, et aussi en étant léger et rapide. Cela nous a demandé de changer de framework ce qui était une grosse perte de temps car il fallait apprendre cet techno en plus. Cependant, le gain de temps et la structure que propose Nuxt nous fera gagner du temps plus tard dans le projet.
 
 Nuxt 3 propose une structure de projet fixe et déterminé, ce qui permet de bien déstructurer son code et de pas tout mélanger.
 Nuxt propose aussi plein de modules pour améliorer son application 
@@ -156,7 +156,7 @@ Vue est un framework qui grandis très vite et commence à prendre de plus en pl
 
 ### 2. Justification du choix pour la mise en oeuvre du CSS.
 Nous allons utiliser tailwind css pour faire le style des pages. 
-Nous faisons ceci car le client ne nous a toujours pas donné de directives précise ce qui oblige à être très flexible sur le style des pages et tailwind permet de faire le style des pages plus rapidement que les autres frameworks.
+Nous faisons ceci car le client ne nous a toujours pas donné de directives précises ce qui oblige à être très flexible sur le style des pages et tailwind permet de faire le style des pages plus rapidement que les autres frameworks.
 Nous utilisons aussi Vuetify 3 qui est une Components Based Library faite pour Vue 3. Martin à cependant réussi malgré quelques problèmes à intégrer Tailwind css et vuetify 3 ensemble. Le problème était que les deux frameworks utilisaient des classes qui ont le même nom et donc il y avait des conflits. Ces problèmes ont pu être résolu en ajoutant un prefix "tw" devant les classes tailwind.
 
 
