@@ -48,7 +48,7 @@ Changements de technologies du au choix du client. Celui-ci étant à cheval sur
 Problème de comptabilité de vue3 avec d'autres technologie du à la nouveauté de cette technologie
 
 # Bilan des implémentations individuelles d'US
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
 ## Bilan Basil Huwart
 
 J'ai réalisé la page contact et le formulaire qui permet au visiteur d'envoyer des messages à Electric city qui reçoit ces messages dans l'espace admin. J'ai aussi réalisé la page display dans l'espace admin qui affiche ces messages et permet de les trier en fonction de la date et de l'envoyeur.
@@ -63,4 +63,9 @@ https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'a
 https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-en-personne.
 
 ## Bilan Antoine Geonet
-https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-16-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e.
+
+Cette us n'était pas compliquée techniquement mais m'a quand même appris des nouvelles choses. Une des principale fonctionnalité que j'ai découvert était l'envoie de mail. Je n'avais jamais auparavant fait un système d'envoi de mail automatisé.
+
+Il y a toujours des améliorations possibles et je pense notamment qu'un popup avec peut-être un peu plus de détail serait mieux pour l'utilisation d'un client. Par exemple mettre un lien cliquable qui permet de renvoyer un mail si jamais le client ne l'a pas reçu.
+
+[LIEN US PERSO](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-16-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e)
