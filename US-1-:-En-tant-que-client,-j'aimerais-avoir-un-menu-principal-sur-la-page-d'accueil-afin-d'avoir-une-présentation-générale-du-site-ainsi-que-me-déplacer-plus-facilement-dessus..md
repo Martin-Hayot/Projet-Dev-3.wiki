@@ -30,30 +30,35 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/07c256f4-1018-498a-9739-0d72d80f1709)
 
 # Dépendances techniques
 
 ## Prérequis
 
 [Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+- la page home 
 
 ## Utilisation de l'API
 
 [Liste des endpoints de l'API utilisés]
+pas d'utilisation de l'api
 
 ## Librairies
 
 [Librairies nécessaires pour l'implémentation de la US]
+- Nuxt3 dans ce cas si Nuxtlink plus précisement
 
 ## Impact sur la DB
 
 [Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
-
+aucun
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- créé une nav barre qui contient le nom des différentes pages/endroit du site
+- rendre cliquable chaque nom de page
+- redirigé l'utilisateur au bon endroit suivant la page choisit
 ... 
 
 + Estimation du temps de réalisation
+1h
