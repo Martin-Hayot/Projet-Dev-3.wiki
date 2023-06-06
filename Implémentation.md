@@ -41,7 +41,7 @@ Nous avons utilisé VSCode comme éditeur de code. Nous avons chacun utilisé de
 
 ## Historique de conception
 
-Changements de technologies du au choix du client. Celui-ci étant à cheval sur le SEO. Il voulait un site avec un bon référencement naturelle.
+Changements de technologies du au choix du client. Celui-ci étant à cheval sur le SEO. Il voulait un site avec un bon référencement naturelle. Des changements sont aussi intervenu dans le but d'implémenter des nouvelles technologies comme tailwindCSS par exemple ou pour orienter le style que le site devait avoir.
 
 ## Bugs résiduels / dette technique
 
