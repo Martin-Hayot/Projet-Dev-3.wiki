@@ -68,4 +68,4 @@ Cette us n'était pas compliquée techniquement mais m'a quand même appris des 
 
 Il y a toujours des améliorations possibles et je pense notamment qu'un popup avec peut-être un peu plus de détail serait mieux pour l'utilisation d'un client. Par exemple mettre un lien cliquable qui permet de renvoyer un mail si jamais le client ne l'a pas reçu.
 
-[LIEN US PERSO](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-16-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e)
+[LIEN US PERSO](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-26-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e)
