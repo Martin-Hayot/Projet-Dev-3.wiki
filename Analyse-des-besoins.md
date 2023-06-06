@@ -1,17 +1,17 @@
 # Description générale du projet
 
 ## Présentation du client
-Le client se nomme Arnaud Guerry. Il est ingénieur son, il mixe et fait du mastering de piste audio. Il représentera lors de ce projet la société de mastering/mixage Electric city.
+Le client se nomme Arnaud Guerry. Il est ingénieur son. Il mixe et fait du mastering de piste audio. Il représentera lors de ce projet la société de mastering/mixage Electric city.
 
 ## Présentation du projet
-Monsieur Guerry souhaite faire la refonte du site d'Electric city. Actuellement, leur site présente le studio d'Electric city. Il permet de développer leur visibilité sur internet, ainsi que de les contacter plus facilement. 
+Monsieur Guerry souhaite faire la refonte du site d'Electric city. Actuellement, leur site présente le studio d'Electric city. Il permet de développer leur visibilité sur internet, ainsi que de les contacter plus facilement.
 
 Dans le cadre de ce projet, nous allons améliorer l'ergonomie et le design du site. Ensuite, Il s'agira de développer une interface entre Electric city et ses clients pour pouvoir interagir entre eux directement depuis le site.
 
 ## Objectifs du client
-- Augmenter la visibilité sur internet pour attirer de nouveau client.
-- Facilité l'interaction entre Electric city et leur clients. 
-- Sécuriser le travail effectué lors d'un service sur le site (à définir plus en profondeur)
+- Augmenter la visibilité sur internet pour attirer des nouveaux clients.
+- Faciliter l'interaction entre Electric city et les clients.
+- Sécuriser le travail effectué lors d'un service sur le site
 - Améliorer l'UX et GUI
 
 ## Intervenants
@@ -30,11 +30,11 @@ Etudiants à l'Ephec en Bac 2 de la section technologies de l'informatique.
   - Le site contient la présentation de l'équipe, du studio et de l'équipement.
   - Le site contient un espace client et admin.
   - Il faut que le client puisse commander des masters.
-  - Il faut que le client puisse prendre rendez-vous irl.
+  - Il faut que le client puisse prendre rendez-vous en vrai.
   - Il faut que le SEO soit pris en compte lors de la création du site.
   - Le site doit contenir la localisation du studio
-  - Dans l'espace client, il y a la liste des commandes et on peut voir leur information et leur états.
-  - Dans l'espace admin, il y a la liste des commandes des clients et l'administrateur des commmandes
+  - Dans l'espace client, il y a la liste des commandes et on peut voir leurs informations et leur états.
+  - Dans l'espace admin, il y a la liste des commandes des clients et l'administrateur des commandes
  
 
 ## Contraintes
@@ -44,10 +44,6 @@ Etudiants à l'Ephec en Bac 2 de la section technologies de l'informatique.
 
 
 ## UX/GUI
-
-## Planification
-Un rendez-vous s’effectuera avec le client toutes les deux semaines afin de 
-mettre au point l’avancement et récupérer d’éventuels commentaires.
 
 ## MVP
 Un MVP (aussi appelé « Minimum Viable Product ») sera fourni au client. 
@@ -63,7 +59,7 @@ fonctionnelles. Ce MVP contiendra une liste de fonctionnalité que nous allons d
 
 1. Organisation des interactions
 
-Organisation d'une réunion google meet toute les deux semaines. Si nous avons des questions, le client nous à donner son mail et si besoin urgent nous pouvons le contacter par téléphone.
+Organisation d'une réunion google meet toutes les deux semaines. Nous pouvons poser nos questions par mail et si besoin urgent nous pouvons le contacter par téléphone.
 - mail : arnaud.guerry@gmail.com
 - tél : +32 474 76 30 31
 
@@ -78,9 +74,7 @@ Organisation d'une réunion google meet toute les deux semaines. Si nous avons d
 |   02/03/23           |   Séance question réponse et définition des fonctionnalités et besoin client complet    |   ----------   |
 |   20/04/23        |   présentation de l'avancement du projet      |   ils n'avaient pas encore décidé sur les couleurs et sur le design donc il nous ont dis ok pour ce qu'on avait fait  |
 
-Après cela les contact n'ont pas été programmé suite au décès de la mère du client et son manque de temps. Martin (étant son beau fils ) à tout de même garder contact avec pour lui expliquer l'avancé du projet et le lui montrer mais son implication à donc été réduite.
-
-
+Après cela les contact n'ont pas été programmé suite au décès de la mère du client et son manque de temps. Martin (étant son beau fils) à tout de même garder contact avec pour lui expliquer l'avancé du projet et le lui montrer mais son implication à donc été réduite.
 
 # [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
 
