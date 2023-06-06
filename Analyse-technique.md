@@ -1,7 +1,9 @@
 # Architecture 
 
 ## Schéma d'architecture
-![schema_architecture_projet_dev3 drawio](https://user-images.githubusercontent.com/94972132/233067239-7d972e6f-0758-453d-969b-a1c3120ea7b6.png)
+
+![Architecture_dev3_2023 drawio](https://github.com/Martin-Hayot/Projet-Dev-3/assets/94972132/914f9f30-b506-4171-a19b-28f5463848d9)
+
 ## Explication du schéma d'architecture
 
 Un visiteur peut se connecter s'il a accès à internet et à un browser que soit sur mobile ou ordinateur. Il peut faire une recherche et trouver le site web d'Electric city. Nous avons deux serveur, un serveur API et le serveur backend. Le serveur API contient une api qui permet de récupérer, ajouter, modifier, supprimer des données de la db ainsi que de s'occuper des tâches plus lourde afin que le site soit toujours rapide côté client. Le serveur backend contient la base de données ainsi que les ressources pour le site en lui-même.
