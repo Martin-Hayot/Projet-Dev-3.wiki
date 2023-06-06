@@ -50,6 +50,10 @@ Problème de comptabilité de vue3 avec d'autres technologie du à la nouveauté
 # Bilan des implémentations individuelles d'US
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 ## Bilan Basil Huwart
+
+J'ai réalisé la page contact et le formulaire qui permet au visiteur d'envoyer des messages à Electric city qui reçoit ces messages dans l'espace admin. J'ai aussi réalisé la page display dans l'espace admin qui affiche ces messages et permet de les trier en fonction de la date et de l'envoyeur.
+Cette US était globalement simple et c'est pourquoi j'ai décidé de en faire un peu plus. Le plus compliqué était les routes backend et les demandes à l'api avec laquelle j'ai eux quelques soucis mais dans l'ensemble la difficulté était abordable. J'ai réalisé 2 pages frontend pour cette US ainsi que 3 routes backend. J'ai rajouté une fonctionnalité qui permet de supprimer les messages reçus. Donc cette US se compose en fait de l'US 11 et 18 ainsi qu'une fonctionnalité qui n'est pas dans les US et qui consiste à pouvoir supprimer les messages.
+
 https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.
 
 ## Bilan Gaëtan Leplae
