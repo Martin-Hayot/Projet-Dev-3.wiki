@@ -21,6 +21,14 @@
 
 [US 5 : En tant que client, j'aimerais pouvoir supprimer mon compte afin que Electric city n'ai plus mes données](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-5-:-En-tant-que-client,-j'aimerais-pouvoir-supprimer-mon-compte-afin-que-Electric-city-n'ai-plus-mes-donn%C3%A9es)
 
+[US 6 : En tant que client, j'aimerais pouvoir commander un mastering afin que ma musique soit masterisé.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.)
+
+[US 7 : En tant que client, j'aimerais avoir accès à un historique de mes commandes afin de visualiser celles en cours, celles terminées et récupérer le mastering](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-7-:-En-tant-que-client,-j'aimerais-avoir-accès-à-un-historique-des-mes-commandes-afin-de-visualiser-celle-en-cours,-celle-terminé-et-récupérer-le-mastering.) 
+
+[US 8 : En tant qu'administrateur, j'aimerais avoir accès aux commandes de mes clients afin de pouvoir les traités.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-8-:-En-tant-qu'administrateur,-j'aimerais-avoir-accès-aux-commandes-de-mes-clients-afin-de-pouvoir-les-traités.)
+
+[US 9 : En tant qu'administrateur, j'aimerais pouvoir déposer le master dans l'espace lié à la commande afin qu'une preview soit envoyé au client.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-9-:-En-tant-qu'administrateur,-j'aimerais-pouvoir-déposer-le-master-dans-l'espace-lié-à-la-commande-afin-qu'une-preview-soit-envoyé-au-client.)
+
 [US 10 : En tant que client, j'aimerais avoir accès à une preview du master afin de donner mon feedback et demander une modification si besoin.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-10-:-En-tant-que-client,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-preview-du-master-afin-de-donner-mon-feedback-et-demander-une-modification-si-besoin.)
 
 [US 11 : En tant qu'administrateur, j'aimerais avoir accès aux messages de mes visiteurs afin de connaitre leurs questions et leurs besoins.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.)
@@ -55,17 +63,3 @@
 [US 31 : En tant qu'administrateur, j'aimerais que lorsqu'un visiteur client accède au site ,un pop up pour les cookies apparait afin que si le client veux avoir un compte et passer des commandes, ils puisse le faire.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-31-:-En-tant-qu'administrateur,-j'aimerais-que-lorsqu'un-visiteur-client-acc%C3%A8de-au-site-,un-pop-up-pour-les-cookies-apparait-afin-que-si-le-client-veux-avoir-un-compte-et-passer-des-commandes,-ils-puisse-le-faire.)
 
 [US 34 : En tant que visiteur, j'aimerais avoir un aperçu de genres diffèrents de musique avant et après le mastering afin de voir la maitrise des différents genre d'Electric city](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-34-:-En-tant-que-visiteur,-j'aimerais-avoir-un-aper%C3%A7u-de-genres-diff%C3%A8rents-de-musique-avant-et-apr%C3%A8s-le-mastering-afin-de-voir-la-maitrise-des-diff%C3%A9rents-genre-d'Electric-city)
-
-
-
-
-
-[US 6 : En tant que client, j'aimerais pouvoir commander un mastering afin que ma musique soit masterisé.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.)
-
-[US 7 : En tant que client, j'aimerais avoir accès à un historique de mes commandes afin de visualiser celles en cours, celles terminées et récupérer le mastering](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-7-:-En-tant-que-client,-j'aimerais-avoir-accès-à-un-historique-des-mes-commandes-afin-de-visualiser-celle-en-cours,-celle-terminé-et-récupérer-le-mastering.) 
-
-[US 8 : En tant qu'administrateur, j'aimerais avoir accès aux commandes de mes clients afin de pouvoir les traités.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-8-:-En-tant-qu'administrateur,-j'aimerais-avoir-accès-aux-commandes-de-mes-clients-afin-de-pouvoir-les-traités.)
-
-
-[US 9 : En tant qu'administrateur, j'aimerais pouvoir déposer le master dans l'espace lié à la commande afin qu'une preview soit envoyé au client.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-9-:-En-tant-qu'administrateur,-j'aimerais-pouvoir-déposer-le-master-dans-l'espace-lié-à-la-commande-afin-qu'une-preview-soit-envoyé-au-client.)
-
