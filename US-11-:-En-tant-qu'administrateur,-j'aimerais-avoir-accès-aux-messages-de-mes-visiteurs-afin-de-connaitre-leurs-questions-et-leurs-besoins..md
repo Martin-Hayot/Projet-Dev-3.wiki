@@ -47,7 +47,7 @@ Le visiteur doit avoir accès à un interface qui lui permet d'envoyer un messag
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+aucune spécifiquement
 
 ## Impact sur la DB
 
