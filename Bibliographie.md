@@ -1,5 +1,5 @@
 
-Nous avons mit beaucoup de ressources qui étaient utiles dans un canal sur discord pour que tout le monde puisse aller chercher plus facilement des solutions à leurs problèmes. Ces ressources, étant souvent consultées par des personnes différentes à des moments différents, nous avons décidés de ne pas y ajouter les dates de consultations. Voici les ressources les plus importantes : 
+Nous avons mit beaucoup de ressources qui étaient utiles dans un canal sur discord pour que tout le monde puisse aller chercher plus facilement des solutions à leurs problèmes. Ces ressources, étant souvent consultées par des chacun d'entre nous à des moments différents, nous avons pensé qu'il ne serait pas pertinent d'y ajouter les dates de consultations. Voici les ressources les plus importantes : 
 
 Si URL : 
 * Auteur, titre, date de publication, URL, date de consultation
