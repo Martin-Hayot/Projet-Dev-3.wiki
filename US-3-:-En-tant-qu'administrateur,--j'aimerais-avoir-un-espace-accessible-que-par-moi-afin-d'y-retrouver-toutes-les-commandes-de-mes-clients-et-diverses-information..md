@@ -9,6 +9,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Critères d'acceptation
   - Un bouton en haut a droite est bien visible
+  - 
 
 ## Validations fonctionnelles spécifiques à la US
   - Lors du clique sur le bouton, cela me redirige vers l'espace admin. 
