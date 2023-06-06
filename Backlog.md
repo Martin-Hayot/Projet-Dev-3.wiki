@@ -8,8 +8,6 @@
 
 # User Stories
 
-[A TRIER PAR PRIORITE]
-
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
 
