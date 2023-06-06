@@ -34,16 +34,16 @@ Tout d'abord les désavantages de Node.js ne nous impact pas trop dans notre pro
 ## Express.js
 De plus nous utilisons le framework Express.js de Node.js. Nous avons choisi Express.js car nous l'avions vu lors d'un workshop, ce qui nous donnait l'avantage de ne pas partir de 0. Aussi Express.js est très réputé pour sa simplicité et sa facilité d'utilisation, ce qui nous aide nous en tant que débutant. Cela se couple avec sa large communauté et la facilité pour trouver de l'aide quand nous faisons face à un problème ou quand on se pose des questions.
 
-express a le défaut d'être minimaliste et pas forcément le plus rapide mais cela ne nous gêne pas dans notre projet.
+Express a le défaut d'être minimaliste et pas forcément le plus rapide mais cela ne nous gêne pas dans notre projet.
 
 
 # Autres options : 
 
 1. Django
 
-Il est vrai que Django possèdes de gros avantages comme ses nombreuses fonctionnalités déjà implémetées, la scurité et sa "scalability". Mais nous avons décidés de ne pas le choisir pour les raisons suivantes:
+Il est vrai que Django possèdes de gros avantages comme ses nombreuses fonctionnalités déjà implémentéés, la sécurité et sa "scalability". Mais nous avons décidé de ne pas le choisir pour les raisons suivantes:
 
-* d'abord, il est écrit en Python. Certes le python est un language que nous maîtrisons et qui est réputé à juste titre pour son accessibilté et sa facilité d'utilisation, mais le fait d'avoir un langage différent coté frontend et backend augmente la possibilité d'erreurs de compatibilité.
+* d'abord, il est écrit en Python. Certes le python est un langage que nous maîtrisons et qui est réputé à juste titre pour son accessibilité et sa facilité d'utilisation, mais le fait d'avoir un langage différent coté frontend et backend augmente la possibilité d'erreurs de compatibilité.
 * Ensuite, La philosophie "batteries included" peut entraîner un code lourd qui utilise beaucoup de ressources et de temps du server, ce qui peut être problématique pour les petites applications web.
 * Enfin, le besoin de "scalability" n'est pas nécessaire dans notre projet vu la petite taille de notre site et sa relative petite chance d'être encore agrandi.
 
@@ -51,17 +51,18 @@ Il est vrai que Django possèdes de gros avantages comme ses nombreuses fonction
 
 Une autre alternative sérieuse est PHP.
 
-PHP est un langage qui seul peut déjà être utilisé coté backend avec des package comme WAMP qui permette de mettre un site sur pied très facilement et très rapidement. Aussi PHP, avec un framework comme symfonie, permet d'avoir un code bien organisé, facilement compréhensible et flexible. De plus, PHP est reconnu pour sa réutilisabilité, ses modules de connexion http et au base de données inclus nativement et sa rapidité pour charger des pages.
+PHP est un langage qui seul peut déjà être utilisé coté backend avec des packages comme WAMP qui permette de mettre un site sur pied très facilement et très rapidement. Aussi PHP, avec un framework comme symfonie, permet d'avoir un code bien organisé, facilement compréhensible et flexible. De plus, PHP est reconnu pour sa réutilisabilité, ses modules de connexion http et au base de données inclus nativement et sa rapidité pour charger des pages.
 
-Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage qu'aucun de nous ne maîtrisent et donc se lancer dans l'apprentissage de PHP ralentirait le début de notre projet. Il a aussi des problème notamment du à sa syntaxe qui est très permissive mais qui du coup peut entrainer facilement des failles de sécurité.
+Malgré ces nombreux avantages, PHP a le gros défaut d'être un langage qu'aucun de nous ne maîtrise et donc se lancer dans l'apprentissage de PHP ralentirait le début de notre projet. Il a aussi des problèmes notamment du à sa syntaxe qui est très permissive mais qui du coup peut entrainer facilement des failles de sécurité.
 
 
 2. Organisation du code
 
-- Le dossier serveur contient tous les fichiers nécessaire pour faire tourner le backend.
+- Le dossier server contient tous les fichiers nécessaire pour faire tourner le backend.
   - Le dossier routes contient les différents endpoint de l'app
+  - Le dossier prisma contient les modèles de la base de données
   - Le dossier controllers contient toutes les fonctions à effectuer lors de la requête associé.  
-- Le dossier client contient tous les fichiers nécessaire pour faire tourner le frontend.
+- Le dossier client contient toutes ressources nécessaires pour faire fonctionner le frontend.
 
 3. Diagramme de classes UML
 
