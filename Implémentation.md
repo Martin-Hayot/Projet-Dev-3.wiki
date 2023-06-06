@@ -1,7 +1,6 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
-
+Nous avons utilisé VSCode comme éditeur de code. Nous avons chacun utilisé des outils de linting différents mais nous avons décidés de règles de codage similaires. Nous avons tous coder en CamelCase pour ce projet.
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
