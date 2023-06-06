@@ -14,8 +14,7 @@ L'intérêt ici est que le mail s'envoie après que la commande du client soit e
 
 * Lorsque le client valide sa commande sur le site : 
    - Si tout va bien, il reçoit son mail dans les 5 minutes suivant l'enregistrement de la commande
-   - Si il y a un problème avec le serveur, un mail est directement envoyé au client disant de réessayer ultérieurement
-   - Si au bout de 5 minutes aucun mail n'est reçu, un mail est envoyé pour dire qu'il y a eu un problème et qu'il est préférable d'appeler si la commande est bien reçue par l'entreprise
+   - Si il ne reçoit pas de mail, cela veut dire qu'il y a eu un problème dans l'enregistrement de la commande il doit réessayer
 
 ## Validations génériques
 
