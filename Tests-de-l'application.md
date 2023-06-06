@@ -27,9 +27,9 @@
 
 # Tests individuels
 
-## Etudiant 1
+## Basil Huwart
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
+vue3 n'ayant ses outils de test en frontend toujours en alpha, nous n'avons pu faire que des tests coté backend.
+Mes testes se trouvent dans mon US perso
+
 
