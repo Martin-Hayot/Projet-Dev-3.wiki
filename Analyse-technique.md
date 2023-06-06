@@ -72,7 +72,7 @@ Le backend écoute sur un certain port. Si une requête est réceptionnée, on p
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-[Lien vers la liste des endpoints documentés](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints documentés](https://app.swaggerhub.com/apis-docs/MINILEPIN_1/electric-city/1.0)
 
 # Base de données
 
