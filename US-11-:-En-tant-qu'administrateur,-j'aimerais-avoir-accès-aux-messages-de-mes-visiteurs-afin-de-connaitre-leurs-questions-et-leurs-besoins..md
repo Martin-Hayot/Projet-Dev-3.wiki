@@ -129,6 +129,13 @@ describe('POST /', () => {
 });
 ```
 
+### tableau associé : 
+
+| INPUT                                       | OUTPUT                                                                 |
+|---------------------------------------------|------------------------------------------------------------------------|
+| email: test@email.com<br/>message: Ceci est un message de test <br/> **Test l'envoie correct des données**    | statusCode: 200<br/>body: { id: 1, email: 'test@email.com', message: 'Ceci est un message de test' }<br/>createData: { data: { email: 'test@email.com', message: 'Ceci est un message de test', date: expect.any(String) } } <br/> **Les données sont correctement envoyées et le status est bien le status attendu (200)**|
+| email: test@email.com<br/>message: Something went wrong <br/>    **Test l'envoie incorrect des données**     | statusCode: 500<br/>body: { message: 'Something went wrong' } <br/> **L'erreur renvoie un message d'erreur et le status est bien le status attendu (500)**  |
+
 ### code du test la route adminMessages
 
 ```javascript
@@ -172,6 +179,13 @@ describe('GET /', () => {
 })
 
 ```
+### tableau associé
+
+| INPUT                                               | OUTPUT                                                                                                  |
+|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| **Pas de paramètres d'entrée pour GET**         | statusCode: 200<br/>body: [{id: '1', message: 'Test 1'}, {id: '2', message: 'Test 2'}] <br/> **En cas de succès, les données sont correctement reçues et le status est le status attendu (200)**                    |
+| **Pas de paramètres d'entrée pour GET**               | statusCode: 500<br/>body: {message: 'Something went wrong'} <br/> **En cas d'erreur, aucune donnée n'est reçue et le status est le status attendu (500)**                                                |
+
 
 ### code du test de la route deleteMessages
 
@@ -231,3 +245,13 @@ describe('PUT /', () => {
 })
 
 ```
+
+### tableau associé
+
+| INPUT                        | OUTPUT                                                                 |
+|------------------------------|-----------------------------------------------------------------------|
+| {}     <br/> **Test de l'envoie d'aucune donnée**                      | statusCode: 400<br/>body: {error: "il manque l'id"}         <br/> **L'erreur renvoie le message d'erreur correspondant et le status est bien le status attendu (400)**          |
+| {id: '123'}          <br/> **Test de l'envoie d'une donnée mais qui n'existe pas dans la base de donnée**        | statusCode: 400<br/>body: {error: 'aucun message avec cette id'} <br/>  **L'erreur renvoie le message correspondant et le status est bien le status attendu (400)**   |
+| {id: '123'}        <br/>  **Test de l'envoie d'une donnée qui existe bien dans la base de donnée**          | statusCode: 200<br/>body: {ok: 'nickel'} <br/>            **Aucune erreur n'est renvoyée et les status est bien le status attendu (200)**                 |
+| {id: '123'}     <br/>   **Test d'une erreur coté serveur**          | statusCode: 500<br/>body: {message: 'erreur 500'}       <br/>    **L'erreur renvoie le message correspondant et le status est bien le status attendu (500)**          |
+
