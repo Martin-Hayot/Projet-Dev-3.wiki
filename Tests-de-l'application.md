@@ -29,6 +29,9 @@
 
 
 ## Bilan général des tests
+ - Sur les seuls type de tests que nous avons su faire, tous les test sont réussi avec un total de 39 tests pour tous les endpoints. 
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/98beb6b6-a382-4a0e-9890-22af560a6cca)
+
 
 [Analyse de la qualité de la validation du projet]
 
