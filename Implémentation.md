@@ -36,7 +36,7 @@ Nous avons utilisé VSCode comme éditeur de code. Nous avons chacun utilisé de
 
 # Sprint 6
 
-- déployement
+- déploiement
 
 
 ## Historique de conception
