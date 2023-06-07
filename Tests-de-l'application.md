@@ -1,6 +1,11 @@
 # Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+- Pour les tests nous avons utilisé la librairie jest qui étais la plus adéquate a notre situation. Jest permet de couvrir tout type de test mais aussi 
+  étais une des rares librairie de testing qui étais compatible avec nos technologies très récente tel que Nuxt 3. Cela nous a d'ailleurs causé des 
+  problèmes car aucun test coté frontend n'est possible actuellement . La non possibilité de faire des tests coté client, est dû aux technologies 
+  récentes qui sont pas encore compatibles avec les librairies de testing. Outres cela , la documentation est manquantes et l' outil de test Nuxt 3 n'a 
+  pas été mis a jour depuis 2.
+- Conclusion: Nous avons su faire que des testings fonctionnels sur les endpoint de l'api.
 
 ## Tests unitaires : Bilan
 
@@ -11,21 +16,27 @@
 - si possible la couverture des tests concernés.  
 - Le lien vers le code des tests en question
 ]
-
+- nombre de test : 39
+- Nous testons d'abord avec des bonnes valeurs et nous testons pour voir si ces bonnes valeur sont bien traitées. Ensuite nous testons avec des valeurs 
+  input mauvaise et nous vérifions bien que la valeur de retour retourne bien une erreur et pas n'importe laquelle mais un type d'erreur bien précis.
+- Pour chaque test de routes api différentes nous simulons un environnement en créant des données temporaire dans la db qui sont automatiquement créé 
+  lors du lancement des test et supprimé directement après la fin des test. Cela est simulé pour chaque route api testé, donc elle ne sont pas 
+  indépendante les unes par rapport au autres 
 ## Tests d'intégration : Bilan 
-
-[Idem]
 
 
 ## Tests end-to-end : Bilan 
 
-[Idem] 
 
 ## Bilan général des tests
 
 [Analyse de la qualité de la validation du projet]
 
 # Tests individuels
+
+## Gaetan Leplae
+
+Ayant rencontré énormément de problème pour les testings de mon [US PERSO](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masterisé.), j'ai effectué les testing de beaucoup de route tel que toutes les routes api /orders , /profile et également /auths avec martin.
 
 ## Basil Huwart
 
