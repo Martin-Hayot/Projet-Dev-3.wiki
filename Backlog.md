@@ -21,7 +21,7 @@
 
 [US 5 : En tant que client, j'aimerais pouvoir supprimer mon compte afin que Electric city n'ai plus mes données](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-5-:-En-tant-que-client,-j'aimerais-pouvoir-supprimer-mon-compte-afin-que-Electric-city-n'ai-plus-mes-donn%C3%A9es)
 
-[US 6 : En tant que client, j'aimerais pouvoir commander un mastering afin que ma musique soit masterisé.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.)
+US PERSO GAETAN [US 6 : En tant que client, j'aimerais pouvoir commander un mastering afin que ma musique soit masterisé.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.)
 
 [US 7 : En tant que client, j'aimerais avoir accès à un historique de mes commandes afin de visualiser celles en cours, celles terminées et récupérer le mastering](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-7-:-En-tant-que-client,-j'aimerais-avoir-accès-à-un-historique-des-mes-commandes-afin-de-visualiser-celle-en-cours,-celle-terminé-et-récupérer-le-mastering.) 
 
@@ -31,7 +31,7 @@
 
 [US 10 : En tant que client, j'aimerais avoir accès à une preview du master afin de donner mon feedback et demander une modification si besoin.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-10-:-En-tant-que-client,-j'aimerais-avoir-acc%C3%A8s-%C3%A0-une-preview-du-master-afin-de-donner-mon-feedback-et-demander-une-modification-si-besoin.)
 
-[US 11 : En tant qu'administrateur, j'aimerais avoir accès aux messages de mes visiteurs afin de connaitre leurs questions et leurs besoins.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.)
+US PERSO BASIL [US 11 : En tant qu'administrateur, j'aimerais avoir accès aux messages de mes visiteurs afin de connaitre leurs questions et leurs besoins.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.)
 
 [US 12 : En tant que client j'aimerais pouvoir finaliser la commande lorsque je n'ai plus de feedback à donner afin de recevoir le master final de mon track](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-12-:-En-tant-que-client-j'aimerais-pouvoir-finaliser-la-commande-lorsque-je-n'ai-plus-de-feedback-%C3%A0-donner-afin-de-recevoir-le-master-final-de-mon-track)
 
@@ -51,13 +51,13 @@
 
 
 
-[US 20 : En tant que client, j'aimerais pouvoir prendre rendez vous avec Electric city afin de participer et donner mon feedback directement.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-directement.)
+US PERSO MARTIN [US 20 : En tant que client, j'aimerais pouvoir prendre rendez vous avec Electric city afin de participer et donner mon feedback directement.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-directement.)
 
 [US 21 : En tant que visiteur j'aimerais avoir des infos complémentaire tel que le n° de TVA pour aller vérifier cette société sur le marcher](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-21-:-En-tant-que-visiteur-j'aimerais-avoir-des-infos-compl%C3%A9mentaire-tel-que-le-n%C2%B0-de-TVA-pour-aller-v%C3%A9rifier-cette-soci%C3%A9t%C3%A9-sur-le-marcher)
 
 [US 22 : En tant que visiteur utilisateur j'aimerais avoir une vision de projet réaliser sur les réseau sociaux pour voir leurs impacte](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-22-:-En-tant-que-visiteur---utilisateur-j'aimerais-avoir-une-vision-de-projet-r%C3%A9aliser-sur-les-r%C3%A9seau-sociaux-pour-voir-leurs-impacte)
 
-[US 26 : En tant que client, j'aimerais recevoir un mail de validation lorsque je passe une commande afin de m'avertir que ma commande a bien été enregistrée et envoyée.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-26-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e.)
+US PERSO ANTOINE [US 26 : En tant que client, j'aimerais recevoir un mail de validation lorsque je passe une commande afin de m'avertir que ma commande a bien été enregistrée et envoyée.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-26-:-En-tant-que-client,-j'aimerais-recevoir-un-mail-de-validation-lorsque-je-passe-une-commande-afin-de-m'avertir-que-ma-commande-a-bien-%C3%A9t%C3%A9-enregistr%C3%A9e-et-envoy%C3%A9e.)
 
 
 [US 31 : En tant qu'administrateur, j'aimerais que lorsqu'un visiteur client accède au site ,un pop up pour les cookies apparait afin que si le client veux avoir un compte et passer des commandes, ils puisse le faire.](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-31-:-En-tant-qu'administrateur,-j'aimerais-que-lorsqu'un-visiteur-client-acc%C3%A8de-au-site-,un-pop-up-pour-les-cookies-apparait-afin-que-si-le-client-veux-avoir-un-compte-et-passer-des-commandes,-ils-puisse-le-faire.)
