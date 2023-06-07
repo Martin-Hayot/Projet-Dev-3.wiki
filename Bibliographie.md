@@ -21,6 +21,9 @@ pas de nom de l'auteur, 10/2/2020 https://jeremiechazelle.dev/comment-ecrire-du-
 Web dev simplified, 24/9/2019 https://www.youtube.com/watch?v=FgnxcUQ5vho&t=12s
 
 
+bradtraversy, https://gist.github.com/bradtraversy/b8b72581ddc940e0a41e0bc09172d91b
+
+
 .....
 
 Si document publié : 
