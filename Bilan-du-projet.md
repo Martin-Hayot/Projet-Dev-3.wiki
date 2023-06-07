@@ -1,8 +1,8 @@
 # Bilan de la web app réalisée
 
-Notre projet a été réalisé à temps. Il y a des fonctionnalités auxquelles nous avions pensé mais qui n'ont pas été implémenté par manque de temps ou bien parce qu'elles étaient moins prioritaires. Les deux étapes qui ont été malheureusement été faites un peu moins correctement sont le testing et le déploiement. Ceci dit nous n'avons pas omis pour autant ces deux phases.
+Les fonctionnalité principale du site ont été terminer à temps. Cependant, il y a des fonctionnalités auxquelles nous avions pensé mais qui n'ont pas été implémenté par manque de temps ou bien parce qu'elles étaient moins prioritaires. Les deux étapes qui ont été malheureusement été faites un peu moins correctement est le testing.
 
-Nous avons un peu perdu le contact avec le client, donc on ne sait pas vraiment dire si il est satisfait du résultat. Ceci vis-avis des objectifs que l'ont s'était fixé avec lui, on est à priori plutôt satisfait du résultat final.
+Nous avons un peu perdu contact avec le client suite à quelques problèmes personnelles de sa part. Les demandes du projet ont limité fortement les voies de développement possibles pour le site. Ceci dit, vis-a-vis des objectifs que l'ont s'était fixé avec lui, on est à priori plutôt satisfait du résultat final. Surtout l'espace admin et user.
 
 ## Points fort du projet
 
@@ -17,7 +17,7 @@ Nous avons essayé de se tenir à une réunion par semaine en plus des heures pr
 
 ## Bilan de l'utilisation de Git
 
-Nous avons utilisé Git a très bon escient même si de temps en temps nous avons eu des soucis pour merge les branches. Cela nous a vraiment permis que chacun travaille de son coté et de pouvoir mettre tout en commun très facilement par après.
+Une fois que gitflow à été implémenté, cela a facilité grandement le développement en groupe, cela étant dis Basil et Antoine ont eu quelques difficultés à merge les branches. Cela nous a vraiment permis que chacun travaille de son coté et de pouvoir mettre tout en commun très facilement par après.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
