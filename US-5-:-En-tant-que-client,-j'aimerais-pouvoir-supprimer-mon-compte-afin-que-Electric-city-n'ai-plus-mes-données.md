@@ -28,31 +28,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
   - Dans l'espace client.
 
 ## Maquettes
+![Diagramme sans nom drawio](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/b30a3072-5855-4531-95fb-47c63f4b316a)
+## US non implémenter
+- cette US n'a pas été implémenter par manque de temps
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
-
-# Dépendances techniques
-
-## Prérequis
-
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
-
-## Utilisation de l'API
-
-[Liste des endpoints de l'API utilisés]
-
-## Librairies
-
-[Librairies nécessaires pour l'implémentation de la US]
-
-## Impact sur la DB
-
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
-
-# Découpage en tâches
-
-- Tâche 1
-- Tâche 2
-... 
-
-+ Estimation du temps de réalisation
