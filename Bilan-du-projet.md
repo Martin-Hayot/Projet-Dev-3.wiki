@@ -28,13 +28,13 @@ Il nous a permis de bien classer les Us par ordre de priorité de voir l'avancem
 
 | Type de tâche | Basil Huwart | Antoine Geonet | Martin Hayot | Gaëtan Leplaie | 
 | ------------- | -----------  | -----------    |     -    |      -   |
-| Apprentissage |      10h     | 20 h           |          |          |
-| Rédaction US  |      5h      | 8 h            |          |          |
-| Implem US     |      20h     | 12 h           |          |          |
-| Tâche techn.  |      10h     | 20 h           |          |          |
-| Wiki          |      10h     | 10h            |          |          |
-| Réunion       |      10h     | 10h               |          |          |
-| **Total**     |   **65h**    |**80**          |**80**    |**80**    |
+| Apprentissage |      10h     | 20 h           |   45h    |          |
+| Rédaction US  |      5h      | 8 h            |   8h30   |          |
+| Implem US     |      20h     | 12 h           |   94h    |          |
+| Tâche techn.  |      10h     | 20 h           |   20h    |          |
+| Wiki          |      10h     | 10h            |   8h     |          |
+| Réunion       |      10h     | 10h            |   10h    |          |
+| **Total**     |   **65h**    |**80**          |**185h30**|**80**    |
 
 # Bilans individuels
 
