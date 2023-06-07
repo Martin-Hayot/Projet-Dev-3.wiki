@@ -3,19 +3,13 @@
 Dans l'espace admin, dans l'espace des commandes, si on clique sur une commande ça nous envoie sur la page correspondante de celle-ci et permet de déposer un fichier son qui sera directement envoyé dans l'espace client correspondant.
 
 # Critères d'acceptation
-- Si on clique sur une commande, ça nous envoie sur la bonne page.
 - On peut déposer un fichier son dans l'endroit dédié.
-- Seulement certain format sont accepté pour éviter une erreur.
-- Quand on clique sur le bouton submit, le mix est envoyé au bon client et il peut accéder à une preview
+- un bouton détails se trouve sur chaque commande;
+- la page détails n'a que les détails de la commande spécifié
+
 ## Validations fonctionnelles spécifiques à la US
-
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+- Si on clique sur une commande, ça nous envoie sur la bonne page.
+- Quand on clique sur le bouton submit, le mix est envoyé au bon client
 
 ## Validations génériques
 
@@ -35,35 +29,46 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+dans l'espace admin dans la tableau commande, dans la colonne détails.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/75a0c3da-832a-40d7-a5ee-d1fd543fcd8e)
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/93f97ebd-3804-45f2-b781-3adce88ce56b)
+
+
 
 # Dépendances techniques
 
 ## Prérequis
-
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+- page accueil
+- pouvoir se créé un compte
+- pouvoir se connecter
+- avoir modifier un utilisateur pour le rendre admin
+- vérification du rôle de l'utilisateur lorsqu'on appuie sur le bouton dashboard
+- espace admin
+- page order dans l'espace client
 
 ## Utilisation de l'API
-
-[Liste des endpoints de l'API utilisés]
+- http://localhost:3001/api/orders/details/ methode get
+- http://localhost:3001/api/orders/admin/upload method put
 
 ## Librairies
-
-[Librairies nécessaires pour l'implémentation de la US]
+- vuetify
 
 ## Impact sur la DB
-
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+- lecture de la table Order pour récupéré toutes les données des commandes
+- modification de la colonne masteredFile dans la table Order , on modifie le path du fichier que viens de upload l'admin
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- crée le bouton détails dans une nouvelle colonne détails dans le tableau des commandes
+- créé une nouvelle page contenant toutes les informations de la commande 
+- relié le bouton a la page pour naviguer 
+- sur la nouvelle page créé un form pour sélectionner et envoyer un nouveau fichier
 ... 
 
 + Estimation du temps de réalisation
 Story point : 40
+## Auteur:
+- Gaetan leplae
