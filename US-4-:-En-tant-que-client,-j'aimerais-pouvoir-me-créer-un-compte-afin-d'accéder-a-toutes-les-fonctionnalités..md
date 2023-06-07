@@ -55,6 +55,7 @@ Lors du login, lecture de la table User et modification du accesToken dans cette
 - création des bouton s'inscrire et se connecter
 - création de la table User dans la db
 - création d'une fonction qui génère des accesToken
+- creation de la route API
 - création des requêtes frontend
 ... 
 
