@@ -87,7 +87,7 @@ pm2 start server.js
 pm2 logs
 ```
 
-Les serveur frontend et backend sont tous les deux seulement accessible en https et l'api est accorde tout accès provenant de l'origin electriccity.live.
+Les serveur frontend et backend sont tous les deux seulement accessible en https et l'api accorde tout accès provenant de l'origine electriccity.live.
 
 Le nom de domaine vient de chez goDaddy et nous avons ajouter un sous domaine pour l'api pour activer https.
 
