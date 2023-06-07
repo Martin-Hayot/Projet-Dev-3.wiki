@@ -3,7 +3,24 @@
 Nous avons utilisé VSCode comme éditeur de code. Nous avons chacun utilisé des outils de linting différents mais nous avons décidés de règles de codage similaires. Nous avons tous codé en CamelCase pour ce projet.
 # Bilan global de la réalisation
 
+Nous avons rencontré pas mal de difficulté à cause de Nuxt 3 qui est une technologie très récente. Nous avons dû faire du hybrid rendering en fonction des routes (SSR ou SPA) en fonction des besoins techniques. Nuxt 3 n'a pas encore une documentation complète et claire ce qui à freiner certain aspect du développement, par exemple: l'implémentation de modules et plugin. Nous avons aussi rencontré des problèmes lors de l'implémentation de vuetify car nous utilisions déjà Tailwind css, ce qui a créé des conflits de classes. Martin à réussi toutefois à l'implémenter en modifiant le fichier de configuration tailwind css pour ajouter un mot clé (tw-) devant chaque classe tailwind. Express js à été un très bon choix, nous l'avons tous adoré pour sa simplicité, sa stabilité ainsi que sa documentation et sa popularité(ce qui facilite le troubleshooting). Vue 3 nous a aussi charmé par sa puissance et sa réactivité.
+Vuetify 3 n'a pas été à la hauteur aussi à cause du fait qu'elle était trop récente. En effet, la documentation n'est pas encore complètes, beaucoup d'api pour les composants n'ont pas encore de description ([example](https://vuetifyjs.com/en/api/v-form/)). Certain composant n'étant même pas encore porté sur la version 3 (comme le Calendar pour la us de martin).
+
 ## Historique des fonctionnalités
+- Login
+- Signup
+- Route Error handling
+- Login & Signup error handling
+- Espace client
+- Espace admin
+- prendre des rdv
+- prendre des commandes
+- modifier son profil
+- contacter admin via formulaire
+- téléchargement de fichier
+- upload de fichier
+- Intégration api google maps
+- Intégration api spotify
 
 # MVP
 
