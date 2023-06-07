@@ -7,7 +7,8 @@ Nous avons un peu perdu contact avec le client suite à quelques problèmes pers
 ## Points fort du projet
 
 - Ce site est en réalité 2 sites en 1. Il y a le coté vitrine plutôt dans l'esthétique et le coté espace client/admin qui est là pour être fonctionnel avant tout
-- Le nombre d'enpoint n'est pas excessif pour garder un projet assez simple 
+- La rapidité du site.
+- l'interface utilisateur ergonomique et facile d'utilisation.
 
 # Collaboration
 
