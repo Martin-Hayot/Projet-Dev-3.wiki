@@ -60,7 +60,11 @@ Cette US était globalement simple et c'est pourquoi j'ai décidé de en faire u
 https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.
 
 ## Bilan Martin Hayot
-https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-en-personne.
+
+Ma us consistait à créer un calendrier où on pouvait prendre des rendez-vous avec le client. C'était plus compliquer que prévu car j'ai du créer moi même sans utiliser de librairie externe. Je suis content du résultat mais une des améliorations serait que l'admin puisse décider quels jours sont disponibles.
+Le plus compliqué était la logique de calendrier et la disposition des dates. Par exemple pour savoir si dans la semaine il y a des jours du mois précédents ou le mois prochain. De bien gérer si les dates sont disponibles ou si elles sont pas prises et changer le style en fonction. Il y a pas mal de logique qui en découle ce qui fait qu'a la fin on peut s'y perdre.
+
+[lien us perso](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-20-:-En-tant-que-client,-j'aimerais-pouvoir-prendre-rendez-vous-avec-Electric-city-afin-de-participer-et-donner-mon-feedback-en-personne.)
 
 ## Bilan Antoine Geonet
 
