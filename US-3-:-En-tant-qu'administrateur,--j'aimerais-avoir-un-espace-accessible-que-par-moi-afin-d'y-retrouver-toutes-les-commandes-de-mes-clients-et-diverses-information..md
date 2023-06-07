@@ -9,10 +9,12 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Critères d'acceptation
   - Un bouton en haut a droite est bien visible
-  - 
+  - l'ergonomie de l'espace admin est simple tout comme l'espace client
 
 ## Validations fonctionnelles spécifiques à la US
   - Lors du clique sur le bouton, cela me redirige vers l'espace admin. 
+  - Il n'y a que les comptes admin qui puisse y accéder
+  - Toutes les commandes de tous les clients sont classées
 
 ## Validations génériques
   * La US est couverte par plusieurs tests unitaires, et tous les tests passent
@@ -29,30 +31,39 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/32473ba0-b642-4ec5-a095-0be14ba0819b)
 
 # Dépendances techniques
 
 ## Prérequis
+- Page acceuil
+- Login
+- Bouton dashboard avec vérification de rôle
+- Creation d'un utilisateur admin
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
 
 ## Utilisation de l'API
-
-[Liste des endpoints de l'API utilisés]
+- http://localhost:3001/api/orders/admin method get
+- http://localhost:3001/api/orders/admin/download methode post
+- http://localhost:3001/api/orders/status/edit méthode put
 
 ## Librairies
-
-[Librairies nécessaires pour l'implémentation de la US]
+- vuetify
+- date-fns
+- multer
 
 ## Impact sur la DB
-
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+récupération des données des commande en lecture dans la table Order
+modification (Update) du status de la commande dans la table Order
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- Créé nav bar verticale a gauche avec les différents lien de page 
+- Création dynamique d'un tableau pour y mettre toutes les données des commandes reçus avec la requête GET
+- creation d'un bouton logout en bas de la nav bar
 ... 
 
 + Estimation du temps de réalisation
+20h
+## Auteur
+- Gaetan leplae
