@@ -9,18 +9,13 @@ Chaque commande a un état (pas en cours, en cours, terminé).
 - il y a un bouton qui permette d'aller dans l'espace admin.
 - On peut cliquer sur l'onglet commandes et ça nous envoie à la page des commandes client.
 - Les commandes client sont trié par date ordre croissant(ancien a nouveau).
-- On peut trier les commandes en fonction de leur état.
 - Si on clique sur une commande on est envoyé sur la page de la commande et elle contient toutes les informations.
 
 ## Validations fonctionnelles spécifiques à la US
-
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+- lorsqu'un compte admin se connecte le bouton dashboard le renvoie dans l'espace admin et pas dans l'espace client
+- je peux changer l'état des commandes des clients
+- je peux envoyer le fichier final au client a la commande correspondante
+- je peux télécharger le fichier original que le client a envoyé pour tel commande
 
 ## Validations génériques
 
@@ -44,31 +39,46 @@ Par ex :
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/edd5e3d0-6c66-475c-b52c-2bd9fcdd886b)
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/077c5bae-281e-4f87-b54a-3bb457b5f833)
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+- page accueil
+- pouvoir se créé un compte
+- pouvoir se connecter
+- avoir modifier un utilisateur pour le rendre admin
+- vérification du rôle de l'utilisateur lorsqu'on appuie sur le bouton dashboard
+- espace admin
 
 ## Utilisation de l'API
-
-[Liste des endpoints de l'API utilisés]
+- http://localhost:3001/api/orders/admin methode get
+- http://localhost:3001/api/orders/status/edit method put
+- http://localhost:3001/api/orders/admin/download methode post
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+- vuetify
+- date-fns
 
 ## Impact sur la DB
-
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
-
+- lecture de la table Order pour récupérer toutes les commandes
+- modification de la colonne status dans la table Order
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- création d'un tableau dynamique qui contiendra toutes les données des commandes
+- creation route
+- creation bouton doawnload pour telecharger le fichier original du client
+- creation bouton qui change le statu de la commande
+- creation bouton detail pour acceder a tous les details de cette commande
+- creation d'un nouvelle page detail qui en pkus d'avoir tous les details de la commande, permet aussi d'envoyer le fichier final au client
 ... 
 
 + Estimation du temps de réalisation
+20h
 
+## Auteur:
+- Gaetan Leplae
