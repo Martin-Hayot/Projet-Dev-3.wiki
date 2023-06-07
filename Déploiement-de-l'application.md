@@ -82,7 +82,7 @@ pm2 start .output/server/index.mjs (serveur frontend)
 pm2 start server.js
 ```
 
-- S'il y a des erreurs elles sont stocker et on les voir avec la commande 
+- S'il y a des erreurs elles sont stocker et on peut les voir avec la commande 
 ```
 pm2 logs
 ```
