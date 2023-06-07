@@ -1,6 +1,3 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
   - Sur la page d'accueil, il y a un menu qui reprend les différentes pages disponible sur le site. Sur chaque nom de page différente , lorsque l'on 
@@ -62,3 +59,5 @@ aucun
 
 + Estimation du temps de réalisation
 1h
+
+## Martin
