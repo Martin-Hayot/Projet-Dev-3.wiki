@@ -1,24 +1,16 @@
 # Description, intérêt et objectif
 
-Dans l'espace client, il y a un onglet mastering qui reprends toute les commandes effectué, quel soit terminé ou en cours. On peut les trier par activité (en cours, terminé) ou par date. Je peux cliquer sur chacune des commandes pour voir leur informations spécifique et récupérer le master si terminée.
+Dans l'espace client, il y a un onglet mastering qui reprends toute les commandes effectué, quel soit terminé ou en cours. Je peux voir leur informations spécifique et récupérer le master si terminée.
 
 # Critères d'acceptation
 
 - Je peux accéder à l'onglet mastering.
 - Mes commandes s'affiche toutes et les états de celle-ci sont correct.
-- Je peux cliquer sur chacune, ce qui m'envoie sur sa page.
 - Les informations liées à la commande sont correct.
-- Je peux récupérer le master si la commande est finalisé.
 
 ## Validations fonctionnelles spécifiques à la US
-
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+- l'utilisateur peut recupere le son masterisé si la commande est fini
+- les commande sont trié par date de la plus anciennes a la plus récente
 
 ## Validations génériques
 
@@ -38,36 +30,44 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+dans l'espace admin , une page que pour les commandes
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://github.com/Martin-Hayot/Projet-Dev-3/assets/113911495/09e5fb2e-36a3-4e86-9ffb-56f4c8979961)
 
 # Dépendances techniques
 
 ## Prérequis
+- la création de compte
+- pouvoir se connecter
+- bouton dashboard dans la page d'accueil
+- création de l'espace client
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
 
 ## Utilisation de l'API
+- http://localhost:3001/api/orders/ methode get
+- http://localhost:3001/api/orders/download methode post
 
-[Liste des endpoints de l'API utilisés]
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+- vuetify
+- date-fns
 
 ## Impact sur la DB
-
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+- lecture de la table Order (récupération de toutes les commandes)
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- création d'un tableau dynamique qui contiendra les données de toutes les commandes
+- creation de la table Order dans la db
+- creation route API
+- recuperation de toutes les donnée grace a la requete get
+- rajout d'un bouton download dynamique en fonction du statu de la commande 
 ... 
 
 ## Estimation du temps de réalisation
 - Story point : 40
-
+## Auteur:
+- Gaetan leplae
