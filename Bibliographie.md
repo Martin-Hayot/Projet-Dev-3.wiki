@@ -20,5 +20,8 @@ pas de nom de l'auteur, 10/2/2020 https://jeremiechazelle.dev/comment-ecrire-du-
 
 Web dev simplified, 24/9/2019 https://www.youtube.com/watch?v=FgnxcUQ5vho&t=12s
 
+
+.....
+
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
