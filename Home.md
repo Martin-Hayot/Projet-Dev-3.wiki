@@ -43,7 +43,7 @@ Des notifications par mail seront envoyé pour notifier de chaque étape d'une c
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://electriccity.live)
 
 ## Liens vers les outils
 
