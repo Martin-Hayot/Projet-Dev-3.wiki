@@ -63,3 +63,162 @@ Lors du login, lecture de la table User et modification du accesToken dans cette
 25h
 ## Auteur
 - Martin Hayot
+
+# Testing
+## code des tests unitaire 
+### code des tests de la route api/auth 
+Pour cette us c'est a dire la création d'un compte, je test d'abord avec des valeur d'entré valide , puis je test avec une adresse email déjà utiliser. Il n'y a pas besoins de vérifier si un champs est vide car tout champs dans le formulaire est requis donc le formulaire s'envoie pas si ne serait ce qu'un seul input n'est pas rempli ou si on entre une adresse email invalide ou encore si la confirmation du mot de passe n'est pas le même que le mot de passe.
+
+```javascript
+const axios = require("axios");
+const db = require("../utils/db.server.ts");
+let accessToken = "";
+let accessTokenAdmin = "";
+
+beforeAll(async () => {
+	const deleteUser = await db.User.deleteMany({});
+	const response = await axios.post("http://localhost:3001/api/auth/signup", {
+		email: "admin@admin.com",
+		password: "admin123",
+		firstname: "admin",
+		lastname: "admin",
+	});
+	const editRoleUser = await db.User.update({
+		where: {
+			email: "admin@admin.com",
+		},
+		data: {
+			role: "ADMIN",
+		},
+	});
+});
+afterAll(async () => {
+	const deleteUser = await db.User.deleteMany({});
+});
+
+describe("road to auth", () => {
+	test("POST /signup", async () => {
+		const response = await axios.post("http://localhost:3001/api/auth/signup", {
+			email: "test@example.com",
+			password: "password123",
+			firstname: "jhon",
+			lastname: "Doe",
+		});
+		expect(response.data).toEqual({
+			email: "test@example.com",
+			user_type: "USER",
+			firstname: "jhon",
+			lastname: "Doe",
+		});
+	});
+	test("POST /signup error user already exist", async () => {
+		const response = await axios.post("http://localhost:3001/api/auth/signup", {
+			email: "test@example.com",
+			password: "password123",
+			firstname: "jhon",
+			lastname: "Doe",
+		});
+		expect(response.data).toEqual({ errors: { msg: "User already exists" } });
+	});
+});
+
+describe("road to auth", () => {
+	test("POST /login", async () => {
+		const response = await axios.post("http://localhost:3001/api/auth/login", {
+			email: "test@example.com",
+			password: "password123",
+		});
+		accessToken = response.data.accessToken;
+		expect(response.data).toEqual(
+			expect.objectContaining({
+				email: "test@example.com",
+				role: "USER",
+			})
+		);
+		accessToken = response.data.accessToken;
+	});
+});
+
+describe("road to auth", () => {
+	test("POST /login error password", async () => {
+		const response = await axios.post("http://localhost:3001/api/auth/login", {
+			email: "test@example.com",
+			password: "password",
+		});
+		expect(response.data).toEqual({ errors: { msg: "Invalid credentials" } });
+	});
+});
+
+describe("road to auth ", () => {
+	test("POST /login error email", async () => {
+		const response = await axios.post("http://localhost:3001/api/auth/login", {
+			email: "test@error.com",
+			password: "password123",
+		});
+		expect(response.data).toEqual({ errors: { msg: "User not found" } });
+	});
+});
+
+describe("road to auth", () => {
+	test("POST /login", async () => {
+		const response = await axios.post("http://localhost:3001/api/auth/login", {
+			email: "admin@admin.com",
+			password: "admin123",
+		});
+		accessTokenAdmin = response.data.accessToken;
+		expect(response.data).toEqual(
+			expect.objectContaining({
+				email: "admin@admin.com",
+				role: "ADMIN",
+			})
+		);
+		accessTokenAdmin = response.data.accessToken;
+	});
+});
+
+describe("road to auth", () => {
+	test("GET /role", async () => {
+		const response = await axios.get("http://localhost:3001/api/auth/role", {
+			headers: { Authorization: accessToken },
+		});
+		expect(response.data).toEqual({
+			role: "USER",
+		});
+	});
+});
+
+describe("road to auth", () => {
+	test("GET /role", async () => {
+		const response = await axios.get("http://localhost:3001/api/auth/role", {
+			headers: { Authorization: accessTokenAdmin },
+		});
+		expect(response.data).toEqual({
+			role: "ADMIN",
+		});
+	});
+});
+
+describe("road to auth", () => {
+	test("GET /authenticate", async () => {
+		const response = await axios.get(
+			"http://localhost:3001/api/auth/authenticate",
+			{
+				headers: { Authorization: accessToken },
+			}
+		);
+		expect(response.data).toEqual({
+			authenticated: true,
+		});
+	});
+});
+
+```
+
+### tableau associé : 
+
+| INPUT                                       | OUTPUT                                                                 |
+|---------------------------------------------|------------------------------------------------------------------------|
+| prénom: Jhon <br/>nom: Doe <br/>email: test@email.com<br/>password: password123<br/> **Test l'envoie correct des données**    | data: {email: "test@example.com"<br/>user_type: "USER"<br/>firstname: "jhon"<br/>lastname: "Doe",<br/>}|
+prénom: Jhon <br/>nom: Doe <br/>email: test@email.com<br/>password: password123<br/> **Test l'envoie correct des données mais avec un email deja utiliser**    | {error: {message: "User already exist"}}|
+
+
