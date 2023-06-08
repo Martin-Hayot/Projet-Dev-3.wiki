@@ -8,14 +8,6 @@
 - Conclusion: Nous avons su faire que des testings fonctionnels sur les endpoint de l'api.
 
 ## Tests unitaires : Bilan
-
-[A indiquer : 
-- le nombre de test, 
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-]
 - nombre de test : 39
 - Nous testons d'abord avec des bonnes valeurs et nous testons pour voir si ces bonnes valeur sont bien traitées. Ensuite nous testons avec des valeurs 
   input mauvaise et nous vérifions bien que la valeur de retour retourne bien une erreur et pas n'importe laquelle mais un type d'erreur bien précis.
