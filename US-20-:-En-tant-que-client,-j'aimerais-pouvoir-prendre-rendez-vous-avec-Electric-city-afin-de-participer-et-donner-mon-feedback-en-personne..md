@@ -72,3 +72,123 @@ Utilisation de la db en lecture et en écriture de la table Agenda qui contient 
 + Estimation du temps de réalisation
 
 10h
+auteur : Martin Hayot
+
+
+## Testing 
+test route agenda
+
+tout d'abord je setup mon test 
+
+```javascript 
+beforeAll(async () => {
+	const deleteAgenda = await db.Agenda.deleteMany({});
+	const responseAdmin = await axios.post(
+		"http://localhost:3001/api/auth/signup",
+		{
+			email: "test@example.com",
+			password: "password123",
+			firstname: "Jhon",
+			lastname: "Doe",
+		}
+	);
+	const res = await axios.post("http://localhost:3001/api/auth/login", {
+		email: "test@example.com",
+		password: "password123",
+	});
+	accessToken = res.data.accessToken;
+});
+
+afterAll(async () => {
+	const deleteAgenda = await db.Agenda.deleteMany({});
+	const deleteUser = await db.User.deleteMany({});
+});
+
+```
+
+1er test : 
+```javascript
+describe("Appointments", () => {
+	test("POST /appointments", async () => {
+		const response = await axios.post(
+			"http://localhost:3001/api/agenda/appointments",
+			{
+				accessToken: accessToken,
+				date: "2021-09-01",
+				description: "test",
+				nbrTrack: 1,
+			}
+		);
+		expect(response.data).toEqual({
+			status: "success",
+		});
+	});
+});
+
+```
+| INPUT | OUTPUT |
+| :--------------- |:---------------:|
+| accessToken : JWT, date : "2021-09-01", description: "test", nbrTrack: 1 | status code : 200, response.data : {status: "success"} |
+| if token is not valid | ```{errors: { msg: "Token not found" },authenticated: false,}``` |
+
+2ème test : 
+
+```javascript
+describe("Appointments", () => {
+	test("GET /appointments", async () => {
+		const response = await axios.get(
+			"http://localhost:3001/api/agenda/appointments",
+			{
+				headers: {
+					Authorization: accessToken,
+				},
+			}
+		);
+		orderId = response.data.data[0].id;
+		expect(response.data.data[0]).toEqual(
+			expect.objectContaining({
+				date: "2021-09-01",
+				description: "test",
+				nbrOfTrack: 1,
+			})
+		);
+	});
+});
+```
+| INPUT | OUTPUT |
+| :--------------- |:---------------:|
+| headers : {Authorization: accessToken} | status code : 200, response.data : {data: [{id: orderId, date: "2021-09-01",description: "test",nbrTrack: 1,}],status: "success"} |
+| if token is not valid | ```{errors: { msg: "Token not found" },authenticated: false,}``` |
+
+3ème test : 
+```javascript
+describe("Appointments", () => {
+	test("Get appointment details", async () => {
+		const response = await axios.get(
+			`http://localhost:3001/api/agenda/details/${orderId}`,
+			{
+				headers: {
+					Authorization: accessToken,
+				},
+			}
+		);
+		expect(response.data).toEqual({
+			id: orderId,
+			date: "2021-09-01",
+			description: "test",
+			nbrOfTrack: 1,
+			client: {
+				firstname: "Jhon",
+				lastname: "Doe",
+				email: "test@example.com",
+			},
+		});
+	});
+});
+
+```
+
+| INPUT | OUTPUT |
+| :--------------- |:---------------:|
+| headers : {Authorization: accessToken} | status code : 200, response.data : {id: orderId, date : "2021-09-01", description: "test",nbrOfTrack: 1, firstname : firstname_of_client, lastname: lastname_of_client, email: email_of_client} |
+|db error | status code : 500 |
