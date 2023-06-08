@@ -46,4 +46,6 @@ Ayant rencontré énormément de problème pour les testings de mon [US PERSO](h
 vue3 n'ayant ses outils de test en frontend toujours en alpha, nous n'avons pu faire que des tests coté backend.
 Mes testes se trouvent dans mon US perso : [LIEN US PERSO](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.)
 
+## Martin Hayot
 
+j'ai fait les test de la route agenda et auth pour tout leur endpoint.
