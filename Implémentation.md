@@ -71,10 +71,11 @@ Problème de comptabilité de vue3 avec d'autres technologie du à la nouveauté
 J'ai réalisé la page contact et le formulaire qui permet au visiteur d'envoyer des messages à Electric city qui reçoit ces messages dans l'espace admin. J'ai aussi réalisé la page display dans l'espace admin qui affiche ces messages et permet de les trier en fonction de la date et de l'envoyeur.
 Cette US était globalement simple et c'est pourquoi j'ai décidé de en faire un peu plus. Le plus compliqué était les routes backend et les demandes à l'api avec laquelle j'ai eux quelques soucis mais dans l'ensemble la difficulté était abordable. J'ai réalisé 2 pages frontend pour cette US ainsi que 3 routes backend. J'ai rajouté une fonctionnalité qui permet de supprimer les messages reçus. Donc cette US se compose en fait de l'US 11 et 18 ainsi qu'une fonctionnalité qui n'est pas dans les US et qui consiste à pouvoir supprimer les messages.
 
-[LIEN US PERSO](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-11-:-En-tant-qu'administrateur,-j'aimerais-avoir-acc%C3%A8s-aux-messages-de-mes-visiteurs-afin-de-connaitre-leurs-questions-et-leurs-besoins.)
-
 ## Bilan Gaëtan Leplae
-https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masteris%C3%A9.
+
+Mon us perso étais la fonctionnalité première de notre site, elle consistait a pouvoir faire des commandes. Au premier abord, je trouvais déjà cela difficile car il y a des fichier qui sont envoyer et les données qui doivent être stocker dans la db. J'ai pris beaucoup de temps non seulement pour le frontend pour avoir quelque chose de minimum présentable , clair et facile d'utilisation mais surtout au niveau du backend qui m'a causé pas mal de problème . Le principale problème a été de géré l'envoie de fichier mais aura été résolu grâce a la librairie multer. Ensuite une fois le fichier en notre possession il a fallu que je stocke les fichiers quelque part , ducoup j'ai créé temporairement des dossiers de destination pour les fichiers car on ne stocke pas les fichiers dans la db , plus tard lors du déploiement du site , ces destination seront remplace par une destination dans un cloud. Pour pouvoir par la suite accéder a ces fichier et les télécharger j ai du générer des noms de fichier unique pour éviter tout problème d'unicité de nom de fichier mais bien évidement tout en gardant l'extension du fichier d'origine.
+
+[LIEN US PERSO](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-6-:-En-tant-que-client,-j'aimerais-pouvoir-commander-un-mastering-afin-que-ma-musique-soit-masterisé.)
 
 ## Bilan Martin Hayot
 
