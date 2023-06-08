@@ -80,6 +80,5 @@ Librairies nécessaires pour l'implémentation de la US:
 10 h
 
 # Testing
-## code des tests unitaire 
-### code du test de la route messages 
+Lien vers l'US dont j ai fait les testings [LIEN US](https://github.com/Martin-Hayot/Projet-Dev-3/wiki/US-4-:-En-tant-que-client,-j'aimerais-pouvoir-me-créer-un-compte-afin-d'accéder-a-toutes-les-fonctionnalités.)
 
